@@ -24,11 +24,11 @@ export const ProductGrid = () => {
           <div>
             <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">/// 01 — Catalog</div>
             <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
-              The <span className="text-stroke">Arsenal</span>
+              The <span className="text-stroke">Catalog</span>
             </h2>
           </div>
           <p className="text-muted-foreground max-w-md text-sm md:text-base">
-            Each kit hand-crafted in the lab. Drag, drop, cook up something nasty.
+            Every kit is built and mixed by JVV — sampled, layered, and ready to load.
           </p>
         </div>
 
@@ -38,10 +38,10 @@ export const ProductGrid = () => {
           </div>
         ) : products.length === 0 ? (
           <div className="border border-dashed border-border p-16 text-center">
-            <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">/// EMPTY RACK</div>
-            <h3 className="font-display text-3xl mb-3 uppercase">No kits dropped yet</h3>
+            <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">/// No Products</div>
+            <h3 className="font-display text-3xl mb-3 uppercase">Nothing here yet</h3>
             <p className="text-muted-foreground max-w-md mx-auto">
-              Drop a kit in chat — tell us the name and price and it'll appear here.
+              Connect your Shopify store to start showing kits here.
             </p>
           </div>
         ) : (
