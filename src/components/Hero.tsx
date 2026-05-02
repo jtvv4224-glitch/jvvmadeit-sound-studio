@@ -33,31 +33,29 @@ export const Hero = () => (
         </div>
 
         <h1 className="text-6xl md:text-8xl lg:text-[9rem] font-black leading-[0.85] tracking-tighter uppercase">
-          Hard
+          Built on
           <br />
           <span className="text-stroke">808s.</span>
-          <br />
-          No mercy.
         </h1>
 
         <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
-          <span className="text-foreground font-semibold">JVVMADEIT</span> — trap drum kits, melody loops & 808s for producers cooking in the dark.
+          <span className="text-foreground font-semibold">JVVMADEIT</span> — trap drum kits, melody loops & 808s, mixed and ready to drop in your session.
         </p>
 
         <div className="flex flex-wrap gap-3">
           <Button asChild size="lg" className="bg-foreground text-background hover:bg-bone rounded-none px-8 h-14 font-bold uppercase tracking-wider">
             <a href="#kits">
-              Cop a Kit <ArrowRight className="ml-2 w-4 h-4" />
+              Browse Kits <ArrowRight className="ml-2 w-4 h-4" />
             </a>
           </Button>
           <Button asChild size="lg" variant="outline" className="rounded-none px-8 h-14 border-border hover:bg-foreground hover:text-background font-bold uppercase tracking-wider">
-            <a href="#about">The Lab</a>
+            <a href="#about">How It Works</a>
           </Button>
         </div>
 
         <div className="flex items-center gap-6 md:gap-10 pt-6 font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">
-          <div><span className="text-foreground text-3xl font-black block font-display">808</span>Knock</div>
-          <div><span className="text-foreground text-3xl font-black block font-display">24b</span>Studio</div>
+          <div><span className="text-foreground text-3xl font-black block font-display">808</span>Tuned</div>
+          <div><span className="text-foreground text-3xl font-black block font-display">24-bit</span>Quality</div>
           <div><span className="text-foreground text-3xl font-black block font-display">∞</span>Royalty-Free</div>
         </div>
       </div>
