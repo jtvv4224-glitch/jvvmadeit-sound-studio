@@ -9,7 +9,7 @@ export const Footer = () => (
           <span className="font-display font-black text-lg uppercase tracking-wider">JVVMADEIT</span>
         </div>
         <p className="text-sm text-muted-foreground max-w-xs">
-          Trap producer & sound designer. Crafting heat for the underground.
+          Trap producer & sound designer based in the studio. Kits built from scratch, mixed and ready to use.
         </p>
       </div>
       <div>
@@ -33,7 +33,7 @@ export const Footer = () => (
     </div>
     <div className="container mt-12 pt-6 border-t border-border flex flex-col md:flex-row justify-between gap-4 text-[10px] font-mono text-muted-foreground uppercase tracking-[0.25em]">
       <div>© 2026 JVVMADEIT /// All Rights Reserved</div>
-      <div>Made loud.</div>
+      <div>All kits 100% royalty-free.</div>
     </div>
   </footer>
 );
