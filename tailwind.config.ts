@@ -25,12 +25,9 @@ export default {
         accent: { DEFAULT: "hsl(var(--accent))", foreground: "hsl(var(--accent-foreground))" },
         popover: { DEFAULT: "hsl(var(--popover))", foreground: "hsl(var(--popover-foreground))" },
         card: { DEFAULT: "hsl(var(--card))", foreground: "hsl(var(--card-foreground))" },
-        neon: {
-          pink: "hsl(var(--neon-pink))",
-          cyan: "hsl(var(--neon-cyan))",
-          violet: "hsl(var(--neon-violet))",
-          lime: "hsl(var(--neon-lime))",
-        },
+        bone: "hsl(0 0% 92%)",
+        ash: "hsl(0 0% 40%)",
+        ink: "hsl(0 0% 4%)",
       },
       borderRadius: { lg: "var(--radius)", md: "calc(var(--radius) - 4px)", sm: "calc(var(--radius) - 8px)" },
       keyframes: {
@@ -40,8 +37,15 @@ export default {
         "float-slow": { "0%,100%": { transform: "translateY(0) rotate(0deg)" }, "50%": { transform: "translateY(-20px) rotate(-6deg)" } },
         "spin-slow": { from: { transform: "rotate(0)" }, to: { transform: "rotate(360deg)" } },
         "pulse-glow": {
-          "0%,100%": { opacity: "1", filter: "drop-shadow(0 0 30px hsl(var(--neon-pink)))" },
-          "50%": { opacity: "0.85", filter: "drop-shadow(0 0 60px hsl(var(--neon-cyan)))" }
+          "0%,100%": { opacity: "1", filter: "drop-shadow(0 0 30px hsl(0 0% 100% / 0.3))" },
+          "50%": { opacity: "0.9", filter: "drop-shadow(0 0 60px hsl(0 0% 100% / 0.5))" }
+        },
+        "glitch": {
+          "0%,100%": { transform: "translate(0)" },
+          "20%": { transform: "translate(-2px, 1px)" },
+          "40%": { transform: "translate(2px, -1px)" },
+          "60%": { transform: "translate(-1px, -1px)" },
+          "80%": { transform: "translate(1px, 1px)" },
         },
         "marquee": { from: { transform: "translateX(0)" }, to: { transform: "translateX(-50%)" } },
         "fade-up": { from: { opacity: "0", transform: "translateY(30px)" }, to: { opacity: "1", transform: "translateY(0)" } },
