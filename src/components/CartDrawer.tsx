@@ -21,55 +21,55 @@ export const CartDrawer = () => {
   return (
     <Sheet open={isOpen} onOpenChange={setIsOpen}>
       <SheetTrigger asChild>
-        <Button variant="outline" size="icon" className="relative border-neon-pink/40 bg-background/50 backdrop-blur hover:bg-neon-pink/10 hover:border-neon-pink">
+        <Button variant="outline" size="icon" className="relative rounded-none border-border bg-background hover:bg-foreground hover:text-background">
           <ShoppingCart className="h-5 w-5" />
           {totalItems > 0 && (
-            <Badge className="absolute -top-2 -right-2 h-5 w-5 rounded-full p-0 flex items-center justify-center text-xs bg-neon-pink text-primary-foreground border-0">
+            <Badge className="absolute -top-2 -right-2 h-5 w-5 rounded-none p-0 flex items-center justify-center text-xs bg-foreground text-background border-0">
               {totalItems}
             </Badge>
           )}
         </Button>
       </SheetTrigger>
-      <SheetContent className="w-full sm:max-w-lg flex flex-col h-full glass border-l border-neon-pink/20">
+      <SheetContent className="w-full sm:max-w-lg flex flex-col h-full bg-background border-l border-border">
         <SheetHeader>
-          <SheetTitle className="font-display text-2xl">Your Cart</SheetTitle>
-          <SheetDescription className="font-mono text-xs uppercase tracking-widest">
-            {totalItems === 0 ? "Empty // 00 items" : `${String(totalItems).padStart(2, "0")} items loaded`}
+          <SheetTitle className="font-display text-3xl uppercase tracking-tight">Your Rack</SheetTitle>
+          <SheetDescription className="font-mono text-[10px] uppercase tracking-[0.25em]">
+            {totalItems === 0 ? "/// EMPTY — 00 items" : `/// ${String(totalItems).padStart(2, "0")} items loaded`}
           </SheetDescription>
         </SheetHeader>
         <div className="flex flex-col flex-1 pt-6 min-h-0">
           {items.length === 0 ? (
             <div className="flex-1 flex items-center justify-center">
               <div className="text-center">
-                <ShoppingCart className="h-12 w-12 text-muted-foreground mx-auto mb-4" />
-                <p className="text-muted-foreground">No kits in the rack</p>
+                <ShoppingCart className="h-12 w-12 text-muted-foreground mx-auto mb-4" strokeWidth={1.5} />
+                <p className="text-muted-foreground uppercase font-mono text-xs tracking-widest">No kits in the rack</p>
               </div>
             </div>
           ) : (
             <>
               <div className="flex-1 overflow-y-auto pr-2 min-h-0 space-y-3">
                 {items.map((item) => (
-                  <div key={item.variantId} className="flex gap-4 p-3 rounded-xl border border-border/50 bg-card/40">
-                    <div className="w-16 h-16 rounded-lg overflow-hidden flex-shrink-0 bg-muted">
+                  <div key={item.variantId} className="flex gap-4 p-3 border border-border bg-card">
+                    <div className="w-16 h-16 overflow-hidden flex-shrink-0 bg-secondary">
                       {item.product.node.images?.edges?.[0]?.node && (
-                        <img src={item.product.node.images.edges[0].node.url} alt={item.product.node.title} className="w-full h-full object-cover" />
+                        <img src={item.product.node.images.edges[0].node.url} alt={item.product.node.title} className="w-full h-full object-cover invert-img" />
                       )}
                     </div>
                     <div className="flex-1 min-w-0">
-                      <h4 className="font-semibold truncate">{item.product.node.title}</h4>
-                      <p className="text-xs text-muted-foreground font-mono">{item.selectedOptions.map((o) => o.value).join(" • ")}</p>
-                      <p className="font-bold text-neon-cyan mt-1">{item.price.currencyCode} {parseFloat(item.price.amount).toFixed(2)}</p>
+                      <h4 className="font-bold truncate uppercase">{item.product.node.title}</h4>
+                      <p className="text-xs text-muted-foreground font-mono uppercase tracking-wider">{item.selectedOptions.map((o) => o.value).join(" • ")}</p>
+                      <p className="font-bold mt-1">{item.price.currencyCode} {parseFloat(item.price.amount).toFixed(2)}</p>
                     </div>
                     <div className="flex flex-col items-end gap-2 flex-shrink-0">
-                      <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => removeItem(item.variantId)}>
+                      <Button variant="ghost" size="icon" className="h-6 w-6 rounded-none" onClick={() => removeItem(item.variantId)}>
                         <Trash2 className="h-3 w-3" />
                       </Button>
                       <div className="flex items-center gap-1">
-                        <Button variant="outline" size="icon" className="h-6 w-6" onClick={() => updateQuantity(item.variantId, item.quantity - 1)}>
+                        <Button variant="outline" size="icon" className="h-6 w-6 rounded-none" onClick={() => updateQuantity(item.variantId, item.quantity - 1)}>
                           <Minus className="h-3 w-3" />
                         </Button>
                         <span className="w-6 text-center text-sm font-mono">{item.quantity}</span>
-                        <Button variant="outline" size="icon" className="h-6 w-6" onClick={() => updateQuantity(item.variantId, item.quantity + 1)}>
+                        <Button variant="outline" size="icon" className="h-6 w-6 rounded-none" onClick={() => updateQuantity(item.variantId, item.quantity + 1)}>
                           <Plus className="h-3 w-3" />
                         </Button>
                       </div>
@@ -77,12 +77,12 @@ export const CartDrawer = () => {
                   </div>
                 ))}
               </div>
-              <div className="flex-shrink-0 space-y-4 pt-4 border-t border-border/60">
+              <div className="flex-shrink-0 space-y-4 pt-4 border-t border-border">
                 <div className="flex justify-between items-center">
-                  <span className="text-sm uppercase tracking-widest font-mono text-muted-foreground">Total</span>
-                  <span className="text-2xl font-bold text-gradient">{items[0]?.price.currencyCode || "$"} {totalPrice.toFixed(2)}</span>
+                  <span className="text-xs uppercase tracking-[0.25em] font-mono text-muted-foreground">Total</span>
+                  <span className="text-3xl font-display font-black">{items[0]?.price.currencyCode || "$"} {totalPrice.toFixed(2)}</span>
                 </div>
-                <Button onClick={handleCheckout} className="w-full bg-gradient-to-r from-neon-pink via-neon-violet to-neon-cyan hover:opacity-90 text-primary-foreground font-bold" size="lg" disabled={items.length === 0 || isLoading || isSyncing}>
+                <Button onClick={handleCheckout} className="w-full bg-foreground text-background hover:bg-bone rounded-none font-bold uppercase tracking-wider" size="lg" disabled={items.length === 0 || isLoading || isSyncing}>
                   {isLoading || isSyncing ? <Loader2 className="w-4 h-4 animate-spin" /> : <><ExternalLink className="w-4 h-4 mr-2" />Checkout</>}
                 </Button>
               </div>

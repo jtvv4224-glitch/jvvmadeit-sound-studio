@@ -9,7 +9,7 @@ import { useCartSync } from "@/hooks/useCartSync";
 const Index = () => {
   useCartSync();
   return (
-    <main className="relative min-h-screen">
+    <main className="relative min-h-screen grain-fixed">
       <Navbar />
       <Hero />
       <Marquee />
