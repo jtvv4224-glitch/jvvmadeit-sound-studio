@@ -2,7 +2,7 @@ import { Zap, Headphones, Infinity as InfIcon, Download } from "lucide-react";
 
 const features = [
   { icon: Zap, title: "Instant Download", desc: "Files hit your inbox the second checkout clears. No wait, no email delays.", n: "01" },
-  { icon: Headphones, title: "Mixed & Ready", desc: "Everything's mixed at 24-bit. Drop it in your session and go.", n: "02" },
+  { icon: Headphones, title: "Mixed & Ready", desc: "Everything's mixed at 32-bit. Drop it in your session and go.", n: "02" },
   { icon: InfIcon, title: "Royalty-Free", desc: "Use in unlimited beats. No splits, no clearances — yours forever.", n: "03" },
   { icon: Download, title: "Lifetime Access", desc: "Re-download any kit from your account whenever you need it.", n: "04" },
 ];
@@ -14,7 +14,7 @@ export const Features = () => (
       <div className="max-w-3xl mb-16">
         <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">/// 02 — Why JVV</div>
         <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
-          Made to <span className="text-stroke">use.</span>
+          What you <span className="text-stroke">get.</span>
         </h2>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border-t border-l border-border">
