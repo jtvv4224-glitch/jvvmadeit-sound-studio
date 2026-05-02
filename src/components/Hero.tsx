@@ -33,13 +33,13 @@ export const Hero = () => (
         </div>
 
         <h1 className="text-6xl md:text-8xl lg:text-[9rem] font-black leading-[0.85] tracking-tighter uppercase">
-          Built on
+          JVVMADEIT
           <br />
-          <span className="text-stroke">808s.</span>
+          <span className="text-stroke">Sound Kits.</span>
         </h1>
 
         <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
-          <span className="text-foreground font-semibold">JVVMADEIT</span> — trap drum kits, melody loops & 808s, mixed and ready to drop in your session.
+          Trap drum kits, melody loops & 808s by <span className="text-foreground font-semibold">JVVMADEIT</span> — mixed at 32-bit and ready to load.
         </p>
 
         <div className="flex flex-wrap gap-3">
@@ -54,8 +54,8 @@ export const Hero = () => (
         </div>
 
         <div className="flex items-center gap-6 md:gap-10 pt-6 font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">
-          <div><span className="text-foreground text-3xl font-black block font-display">808</span>Tuned</div>
-          <div><span className="text-foreground text-3xl font-black block font-display">24-bit</span>Quality</div>
+          <div><span className="text-foreground text-3xl font-black block font-display">808</span>Samples</div>
+          <div><span className="text-foreground text-3xl font-black block font-display">32-bit</span>Depth</div>
           <div><span className="text-foreground text-3xl font-black block font-display">∞</span>Royalty-Free</div>
         </div>
       </div>
