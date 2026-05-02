@@ -9,7 +9,7 @@ export const Footer = () => (
           <span className="font-display font-black text-lg uppercase tracking-wider">JVVMADEIT</span>
         </div>
         <p className="text-sm text-muted-foreground max-w-xs">
-          Trap producer & sound designer based in the studio. Kits built from scratch, mixed and ready to use.
+          Trap producer & sound designer based in the Milwaukee, WI. Kits are built from scratch, mixed and ready to use.
         </p>
       </div>
       <div>
