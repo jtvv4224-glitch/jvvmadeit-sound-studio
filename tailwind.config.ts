@@ -64,6 +64,7 @@ export default {
         "marquee": "marquee 30s linear infinite",
         "fade-up": "fade-up 0.8s ease-out forwards",
         "wave": "wave 1.2s ease-in-out infinite",
+        "glitch": "glitch 0.4s ease-in-out infinite",
       },
     },
   },
