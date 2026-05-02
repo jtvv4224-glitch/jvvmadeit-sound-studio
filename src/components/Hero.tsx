@@ -5,11 +5,11 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 
 const Equalizer = () => (
-  <div className="flex items-end gap-1 h-8">
+  <div className="flex items-end gap-1 h-6">
     {[0.6, 1, 0.4, 0.8, 0.5, 0.9, 0.7, 1, 0.5, 0.8].map((_, i) => (
       <span
         key={i}
-        className="w-1 bg-gradient-to-t from-neon-pink to-neon-cyan rounded-full origin-bottom animate-wave"
+        className="w-[3px] bg-foreground rounded-sm origin-bottom animate-wave"
         style={{ height: "100%", animationDelay: `${i * 0.1}s` }}
       />
     ))}
@@ -17,65 +17,67 @@ const Equalizer = () => (
 );
 
 export const Hero = () => (
-  <section className="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden noise">
-    <div className="absolute inset-0 grid-bg opacity-30" />
-    <div className="absolute -top-32 -right-32 w-[600px] h-[600px] rounded-full bg-neon-pink/20 blur-[120px]" />
-    <div className="absolute bottom-0 -left-32 w-[500px] h-[500px] rounded-full bg-neon-cyan/20 blur-[120px]" />
+  <section className="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden grain">
+    <div className="absolute inset-0 grid-bg opacity-60" />
+    <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[800px] h-[800px] rounded-full bg-foreground/[0.03] blur-3xl" />
 
-    {/* Floating 3D orbs */}
-    <img src={orb1} alt="" aria-hidden className="absolute top-24 right-[8%] w-32 md:w-44 animate-float opacity-90 pointer-events-none" />
-    <img src={orb2} alt="" aria-hidden className="absolute bottom-16 left-[5%] w-24 md:w-36 animate-float-slow opacity-80 pointer-events-none" />
+    {/* Floating 3D objects */}
+    <img src={orb1} alt="" aria-hidden className="absolute top-28 right-[6%] w-32 md:w-44 animate-float opacity-70 invert-img mix-blend-screen pointer-events-none" />
+    <img src={orb2} alt="" aria-hidden className="absolute bottom-20 left-[4%] w-28 md:w-40 animate-float-slow opacity-60 mix-blend-screen pointer-events-none" />
 
     <div className="container relative z-10 grid lg:grid-cols-2 gap-12 items-center">
       <div className="space-y-8 animate-fade-up">
-        <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full glass border border-neon-pink/30">
+        <div className="inline-flex items-center gap-3 px-4 py-2 border border-border bg-background/60 backdrop-blur">
           <Equalizer />
-          <span className="font-mono text-xs uppercase tracking-widest">New Drop // Vol. 04</span>
+          <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">Vol.04 // Trap Drum Kit</span>
         </div>
 
-        <h1 className="text-5xl md:text-7xl lg:text-8xl font-black leading-[0.9] tracking-tighter">
-          Sound that
+        <h1 className="text-6xl md:text-8xl lg:text-[9rem] font-black leading-[0.85] tracking-tighter uppercase">
+          Hard
           <br />
-          <span className="text-gradient animate-pulse-glow inline-block">hits different.</span>
+          <span className="text-stroke">808s.</span>
+          <br />
+          No mercy.
         </h1>
 
         <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
-          Premium sample packs, drum kits & loops engineered by{" "}
-          <span className="text-foreground font-semibold">JVVMADEIT</span>. Built for producers who refuse to sound like everyone else.
+          <span className="text-foreground font-semibold">JVVMADEIT</span> — trap drum kits, melody loops & 808s for producers cooking in the dark.
         </p>
 
-        <div className="flex flex-wrap gap-4">
-          <Button asChild size="lg" className="bg-gradient-to-r from-neon-pink via-neon-violet to-neon-cyan text-primary-foreground font-bold rounded-full px-8 h-14 hover:opacity-90 glow-pink">
+        <div className="flex flex-wrap gap-3">
+          <Button asChild size="lg" className="bg-foreground text-background hover:bg-bone rounded-none px-8 h-14 font-bold uppercase tracking-wider">
             <a href="#kits">
-              Browse Kits <ArrowRight className="ml-2 w-4 h-4" />
+              Cop a Kit <ArrowRight className="ml-2 w-4 h-4" />
             </a>
           </Button>
-          <Button asChild size="lg" variant="outline" className="rounded-full px-8 h-14 border-foreground/20 hover:bg-foreground/5 font-bold">
-            <a href="#about">The Story</a>
+          <Button asChild size="lg" variant="outline" className="rounded-none px-8 h-14 border-border hover:bg-foreground hover:text-background font-bold uppercase tracking-wider">
+            <a href="#about">The Lab</a>
           </Button>
         </div>
 
-        <div className="flex items-center gap-8 pt-6 font-mono text-xs uppercase tracking-widest text-muted-foreground">
-          <div><span className="text-neon-cyan text-2xl font-bold block font-display">100%</span>Royalty-Free</div>
-          <div><span className="text-neon-pink text-2xl font-bold block font-display">24bit</span>Studio Quality</div>
-          <div><span className="text-neon-violet text-2xl font-bold block font-display">∞</span>Use Forever</div>
+        <div className="flex items-center gap-6 md:gap-10 pt-6 font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">
+          <div><span className="text-foreground text-3xl font-black block font-display">808</span>Knock</div>
+          <div><span className="text-foreground text-3xl font-black block font-display">24b</span>Studio</div>
+          <div><span className="text-foreground text-3xl font-black block font-display">∞</span>Royalty-Free</div>
         </div>
       </div>
 
       <div className="relative animate-fade-up" style={{ animationDelay: "0.2s" }}>
-        <div className="absolute inset-0 bg-gradient-to-tr from-neon-pink/40 via-neon-violet/30 to-neon-cyan/40 blur-3xl rounded-full animate-pulse-glow" />
-        <div className="relative rounded-3xl overflow-hidden border border-white/10 glow-pink">
+        <div className="absolute -inset-4 border border-border" />
+        <div className="absolute top-3 left-3 font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground z-10">/// 001</div>
+        <div className="relative overflow-hidden grain border border-border">
           <img
             src={heroImg}
-            alt="3D sound waveform with neon glow"
+            alt="Distorted chrome 808 subwoofer"
             width={1536}
             height={1024}
-            className="w-full h-auto"
+            className="w-full h-auto invert-img"
           />
+          <div className="absolute inset-0 scanlines opacity-50" />
         </div>
-        <div className="absolute -bottom-6 -left-6 glass rounded-2xl p-4 border border-neon-cyan/40 hidden md:block animate-float-slow">
-          <div className="font-mono text-xs uppercase tracking-widest text-muted-foreground">Now Playing</div>
-          <div className="font-bold mt-1">Midnight Heat — Loop 03</div>
+        <div className="absolute -bottom-4 -right-4 bg-foreground text-background px-4 py-3 hidden md:block">
+          <div className="font-mono text-[10px] uppercase tracking-[0.25em] opacity-70">Now playing</div>
+          <div className="font-bold mt-1 uppercase">Trap Soul — Loop 03</div>
         </div>
       </div>
     </div>

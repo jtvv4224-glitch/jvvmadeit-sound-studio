@@ -26,45 +26,48 @@ export const ProductCard = ({ product, index = 0 }: { product: ShopifyProduct; i
     toast.success(`Added ${product.node.title}`, { position: "top-center" });
   };
 
+  const num = String(index + 1).padStart(3, "0");
+
   return (
     <Link
       to={`/product/${product.node.handle}`}
       className="group relative block animate-fade-up"
-      style={{ animationDelay: `${index * 80}ms`, opacity: 0 }}
+      style={{ animationDelay: `${index * 60}ms`, opacity: 0 }}
     >
-      <div className="relative rounded-2xl overflow-hidden border border-border/60 glass transition-all duration-500 group-hover:border-neon-pink/60 group-hover:-translate-y-1 group-hover:shadow-[0_30px_60px_-20px_hsl(var(--neon-pink)/0.5)]">
-        <div className="relative aspect-square bg-gradient-to-br from-secondary to-card overflow-hidden">
+      <div className="relative border border-border bg-card transition-all duration-300 group-hover:border-foreground">
+        <div className="relative aspect-square bg-secondary overflow-hidden grain">
           {img ? (
             <img
               src={img.url}
               alt={img.altText || product.node.title}
               loading="lazy"
-              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+              className="w-full h-full object-cover invert-img transition-all duration-700 group-hover:scale-110"
             />
           ) : (
             <div className="w-full h-full flex items-center justify-center text-muted-foreground font-mono text-xs">
               NO ARTWORK
             </div>
           )}
-          <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/20 to-transparent opacity-60" />
-          <div className="absolute top-3 left-3 px-3 py-1 rounded-full glass border border-neon-cyan/40 text-xs font-mono uppercase tracking-widest">
-            Kit
+          <div className="absolute inset-0 scanlines opacity-30 pointer-events-none" />
+          <div className="absolute top-0 left-0 px-3 py-1.5 bg-foreground text-background text-[10px] font-mono uppercase tracking-[0.2em]">
+            /{num}
+          </div>
+          <div className="absolute top-0 right-0 px-3 py-1.5 border-l border-b border-border bg-background/70 backdrop-blur text-[10px] font-mono uppercase tracking-[0.2em]">
+            Trap Kit
           </div>
         </div>
 
-        <div className="p-5 space-y-3">
-          <div className="flex items-start justify-between gap-3">
-            <h3 className="font-display font-bold text-lg leading-tight group-hover:text-gradient transition-colors">
-              {product.node.title}
-            </h3>
-          </div>
+        <div className="p-5 space-y-3 border-t border-border">
+          <h3 className="font-display font-bold text-xl leading-tight uppercase">
+            {product.node.title}
+          </h3>
           <p className="text-sm text-muted-foreground line-clamp-2 min-h-[2.5rem]">
-            {product.node.description || "Premium sample pack."}
+            {product.node.description || "Hard-hitting trap kit."}
           </p>
-          <div className="flex items-center justify-between pt-2">
+          <div className="flex items-center justify-between pt-2 border-t border-border">
             <div>
-              <div className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">Price</div>
-              <div className="font-display font-black text-2xl text-gradient">
+              <div className="font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">Price</div>
+              <div className="font-display font-black text-2xl">
                 {price.currencyCode === "USD" ? "$" : ""}{parseFloat(price.amount).toFixed(2)}
               </div>
             </div>
@@ -72,7 +75,7 @@ export const ProductCard = ({ product, index = 0 }: { product: ShopifyProduct; i
               onClick={handleAdd}
               disabled={isLoading || !variant}
               size="icon"
-              className="rounded-full h-12 w-12 bg-gradient-to-br from-neon-pink to-neon-violet hover:opacity-90 text-primary-foreground glow-pink"
+              className="h-12 w-12 rounded-none bg-foreground text-background hover:bg-bone"
             >
               {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <Plus className="w-5 h-5" />}
             </Button>
