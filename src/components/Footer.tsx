@@ -1,4 +1,16 @@
-import { Instagram, Youtube, Twitter } from "lucide-react";
+import { Instagram, Youtube } from "lucide-react";
+
+const TikTokIcon = () => (
+  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.17 8.17 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"/>
+  </svg>
+);
+
+const socials = [
+  { icon: Instagram, href: "https://www.instagram.com/jvvmadeit/" },
+  { icon: TikTokIcon, href: "https://www.tiktok.com/@jvvmadeit" },
+  { icon: Youtube, href: "#" },
+];
 
 export const Footer = () => (
   <footer id="contact" className="relative border-t border-border py-16 mt-0 grain">
@@ -23,8 +35,8 @@ export const Footer = () => (
       <div>
         <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">/// Connect</div>
         <div className="flex gap-2">
-          {[Instagram, Youtube, Twitter].map((Icon, i) => (
-            <a key={i} href="#" className="w-10 h-10 border border-border flex items-center justify-center hover:bg-foreground hover:text-background transition-colors">
+          {socials.map(({ icon: Icon, href }, i) => (
+            <a key={i} href={href} target="_blank" rel="noopener noreferrer" className="w-10 h-10 border border-border flex items-center justify-center hover:bg-foreground hover:text-background transition-colors">
               <Icon className="w-4 h-4" />
             </a>
           ))}
