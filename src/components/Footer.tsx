@@ -9,7 +9,7 @@ const TikTokIcon = () => (
 const socials = [
   { icon: Instagram, href: "https://www.instagram.com/jvvmadeit/" },
   { icon: TikTokIcon, href: "https://www.tiktok.com/@jvvmadeit" },
-  { icon: Youtube, href: "#" },
+  { icon: Youtube, href: "https://www.youtube.com/@jvvmadeit" },
 ];
 
 export const Footer = () => (
