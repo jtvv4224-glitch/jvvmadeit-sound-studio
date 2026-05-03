@@ -27,11 +27,6 @@ export const Hero = () => (
 
     <div className="container relative z-10 grid lg:grid-cols-2 gap-12 items-center">
       <div className="space-y-8 animate-fade-up">
-        <div className="inline-flex items-center gap-3 px-4 py-2 border border-border bg-background/60 backdrop-blur">
-          <Equalizer />
-          <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">Vol.04 // Trap Drum Kit</span>
-        </div>
-
         <h1 className="text-6xl md:text-8xl lg:text-[9rem] font-black leading-[0.85] tracking-tighter uppercase">
           JVVMADEIT
           <br />
