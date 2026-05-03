@@ -68,10 +68,6 @@ export const Hero = () => (
           />
           <div className="absolute inset-0 scanlines opacity-50" />
         </div>
-        <div className="absolute -bottom-4 -right-4 bg-foreground text-background px-4 py-3 hidden md:block">
-          <div className="font-mono text-[10px] uppercase tracking-[0.25em] opacity-70">Now playing</div>
-          <div className="font-bold mt-1 uppercase">Trap Soul — Loop 03</div>
-        </div>
       </div>
     </div>
   </section>
