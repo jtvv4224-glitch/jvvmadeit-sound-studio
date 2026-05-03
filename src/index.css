@@ -95,4 +95,26 @@
     pointer-events: none;
   }
   .invert-img { filter: grayscale(1) contrast(1.1); }
+
+  /* Intro animation */
+  @keyframes intro-reveal {
+    0% { transform: translateY(100%); }
+    100% { transform: translateY(0); }
+  }
+  @keyframes intro-wipe {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(101%); }
+  }
+  @keyframes intro-bar {
+    0% { transform: scaleX(0); }
+    100% { transform: scaleX(1); }
+  }
+  @keyframes intro-fade-in {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+  .intro-reveal { animation: intro-reveal 0.9s cubic-bezier(0.83, 0, 0.17, 1) 0.2s both; }
+  .intro-wipe { animation: intro-wipe 0.8s cubic-bezier(0.83, 0, 0.17, 1) 0.9s both; }
+  .intro-bar { animation: intro-bar 1.6s cubic-bezier(0.83, 0, 0.17, 1) 0.1s both; }
+  .intro-fade-in { animation: intro-fade-in 0.6s ease-out 0.4s both; }
 }
