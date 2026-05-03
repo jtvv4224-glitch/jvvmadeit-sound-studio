@@ -28,7 +28,7 @@ export const ProductGrid = () => {
             </h2>
           </div>
           <p className="text-muted-foreground max-w-md text-sm md:text-base">
-            Every kit is built and mixed by JVV — sampled, layered, and ready to load.
+            Every kit is built and mixed by jvvmadeit — sampled, layered, and ready to load.
           </p>
         </div>
 
