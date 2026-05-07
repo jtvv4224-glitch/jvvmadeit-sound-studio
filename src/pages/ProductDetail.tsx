@@ -45,7 +45,7 @@ const ProductDetail = () => {
       <Navbar />
       <section className="container pt-32 pb-16">
         <Link to="/" className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.25em] text-muted-foreground hover:text-foreground mb-8">
-          <ArrowLeft className="w-4 h-4" /> Back to rack
+          <ArrowLeft className="w-4 h-4" /> Back
         </Link>
 
         {loading ? (
@@ -60,13 +60,13 @@ const ProductDetail = () => {
               </div>
             </div>
             <div className="space-y-6">
-              <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">/// Trap Drum Kit</div>
+              <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">/// JVVMADEIT</div>
               <h1 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">{product.title}</h1>
               <div className="text-4xl font-display font-black">
                 {product.priceRange.minVariantPrice.currencyCode === "USD" ? "$" : ""}
                 {parseFloat(product.priceRange.minVariantPrice.amount).toFixed(2)}
               </div>
-              <p className="text-muted-foreground leading-relaxed text-lg border-t border-border pt-6">{product.description || "Hard-hitting trap kit."}</p>
+              <p className="text-muted-foreground leading-relaxed text-lg border-t border-border pt-6">{product.description || "Drum kit by JVVMADEIT."}</p>
               <Button onClick={handleAdd} disabled={isLoading || !variant} size="lg" className="rounded-none h-14 px-8 bg-foreground text-background hover:bg-bone font-bold uppercase tracking-wider">
                 {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <><Plus className="w-5 h-5 mr-2" />Add to Cart</>}
               </Button>
