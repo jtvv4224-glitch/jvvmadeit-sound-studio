@@ -32,9 +32,9 @@ export const CartDrawer = () => {
       </SheetTrigger>
       <SheetContent className="w-full sm:max-w-lg flex flex-col h-full bg-background border-l border-border">
         <SheetHeader>
-          <SheetTitle className="font-display text-3xl uppercase tracking-tight">Your Rack</SheetTitle>
+          <SheetTitle className="font-display text-3xl uppercase tracking-tight">Your Cart</SheetTitle>
           <SheetDescription className="font-mono text-[10px] uppercase tracking-[0.25em]">
-            {totalItems === 0 ? "/// EMPTY — 00 items" : `/// ${String(totalItems).padStart(2, "0")} items loaded`}
+            {totalItems === 0 ? "/// EMPTY — 00 items" : `/// ${String(totalItems).padStart(2, "0")} items`}
           </SheetDescription>
         </SheetHeader>
         <div className="flex flex-col flex-1 pt-6 min-h-0">
@@ -42,7 +42,7 @@ export const CartDrawer = () => {
             <div className="flex-1 flex items-center justify-center">
               <div className="text-center">
                 <ShoppingCart className="h-12 w-12 text-muted-foreground mx-auto mb-4" strokeWidth={1.5} />
-                <p className="text-muted-foreground uppercase font-mono text-xs tracking-widest">No kits in the rack</p>
+                <p className="text-muted-foreground uppercase font-mono text-xs tracking-widest">Nothing added yet</p>
               </div>
             </div>
           ) : (
