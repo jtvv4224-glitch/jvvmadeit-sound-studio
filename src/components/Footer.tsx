@@ -28,7 +28,7 @@ export const Footer = () => (
         <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">/// Catalog</div>
         <ul className="space-y-2 text-sm uppercase font-medium">
           <li><a href="#kits" className="hover:text-foreground text-muted-foreground transition-colors">Drum Kits</a></li>
-          <li><a href="#kits" className="hover:text-foreground text-muted-foreground transition-colors">808 Packs</a></li>
+          <li><a href="#kits" className="hover:text-foreground text-muted-foreground transition-colors">Accent Kits</a></li>
           <li><a href="#kits" className="hover:text-foreground text-muted-foreground transition-colors">Melody Loops</a></li>
         </ul>
       </div>
