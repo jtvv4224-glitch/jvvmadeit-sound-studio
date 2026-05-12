@@ -30,11 +30,11 @@ export const Hero = () => (
         <h1 className="text-6xl md:text-8xl lg:text-[9rem] font-black leading-[0.85] tracking-tighter uppercase">
           JVVMADEIT
           <br />
-          <span className="text-stroke">Sound Kits.</span>
+          <span className="text-stroke">Sound Kits</span>
         </h1>
 
         <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
-          Trap drum kits, melody loops & 808s by <span className="text-foreground font-semibold">JVVMADEIT</span> — mixed at 32-bit and ready to load.
+          Trap drum kits, melody loops and accents by <span className="text-foreground font-semibold">JVVMADEIT</span>, mixed and ready to load into your FLP.
         </p>
 
         <div className="flex flex-wrap gap-3">
@@ -44,7 +44,7 @@ export const Hero = () => (
             </a>
           </Button>
           <Button asChild size="lg" variant="outline" className="rounded-none px-8 h-14 border-border hover:bg-foreground hover:text-background font-bold uppercase tracking-wider">
-            <a href="#about">How It Works</a>
+            <a href="#about">ABOUT</a>
           </Button>
         </div>
 
