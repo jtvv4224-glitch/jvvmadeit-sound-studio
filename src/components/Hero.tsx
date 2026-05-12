@@ -61,7 +61,7 @@ export const Hero = () => (
         <div className="relative overflow-hidden grain border border-border">
           <img
             src={heroImg}
-            alt="Distorted chrome 808 subwoofer"
+            alt="Top-down chrome MIDI keyboard"
             width={1536}
             height={1024}
             className="w-full h-auto invert-img"
