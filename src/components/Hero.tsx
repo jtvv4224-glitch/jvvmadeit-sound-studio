@@ -28,6 +28,7 @@ export const Hero = () => {
   const variant = product?.node.variants.edges[0]?.node;
   const img = product?.node.images.edges[0]?.node;
   const price = product?.node.priceRange.minVariantPrice;
+  const cleanTitle = product?.node.title?.replace(/^ACCENT KIT\s*[-—]\s*/i, "") || "OASIS";
 
   const handleAdd = async () => {
     if (!product || !variant) return;
@@ -39,7 +40,7 @@ export const Hero = () => {
       quantity: 1,
       selectedOptions: variant.selectedOptions || [],
     });
-    toast.success(`Added ${product.node.title}`, { position: "top-center" });
+    toast.success(`Added ${cleanTitle}`, { position: "top-center" });
   };
 
   return (
@@ -51,89 +52,103 @@ export const Hero = () => {
       <img src={orb2} alt="" aria-hidden className="absolute bottom-20 left-[4%] w-28 md:w-40 animate-float-slow opacity-60 mix-blend-screen pointer-events-none" />
 
       <div className="container relative z-10 grid lg:grid-cols-2 gap-12 items-center">
-        {/* LEFT — Featured product */}
-        <div className="space-y-6 animate-fade-up order-2 lg:order-1">
-          <div className="font-mono text-[10px] uppercase tracking-[0.35em] text-muted-foreground flex items-center gap-3">
-            <span className="inline-block w-2 h-2 bg-foreground animate-pulse" />
-            /// Featured Drop — Out Now
-          </div>
-
-          <h1 className="text-6xl md:text-7xl lg:text-8xl font-black leading-[0.85] tracking-tighter uppercase">
-            {product?.node.title?.replace(/^ACCENT KIT\s*[-—]\s*/i, "") || "OASIS"}
+        {/* LEFT — Brand */}
+        <div className="space-y-8 animate-fade-up">
+          <h1 className="text-6xl md:text-8xl lg:text-[9rem] font-black leading-[0.85] tracking-tighter uppercase">
+            JVVMADEIT
             <br />
-            <span className="text-stroke text-4xl md:text-5xl lg:text-6xl">Accent Kit</span>
+            <span className="text-stroke">Sound Kits</span>
           </h1>
 
-          <p className="text-base md:text-lg text-muted-foreground max-w-xl leading-relaxed">
-            {product?.node.description ||
-              "Melodic accents and phrases for any track — arps, synth stabs, string phrases. 32-bit, royalty-free, ready to load into your FLP."}
+          <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
+            Trap drum kits, melody loops and accents by <span className="text-foreground font-semibold">JVVMADEIT</span>, mixed and ready to load into your FLP.
           </p>
 
-          <div className="flex flex-wrap items-center gap-4 pt-2">
-            <div>
-              <div className="font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">Price</div>
-              <div className="font-display font-black text-5xl leading-none">
-                {price ? `$${parseFloat(price.amount).toFixed(2)}` : "$5.00"}
-              </div>
-            </div>
-            <div className="h-12 w-px bg-border mx-2 hidden sm:block" />
-            <div className="flex flex-wrap gap-3">
-              <Button
-                onClick={handleAdd}
-                disabled={isLoading || loading || !variant}
-                size="lg"
-                className="bg-foreground text-background hover:bg-bone rounded-none px-8 h-14 font-bold uppercase tracking-wider"
-              >
-                {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <><Plus className="mr-2 w-4 h-4" />Add to Cart</>}
-              </Button>
-              {product && (
-                <Button asChild size="lg" variant="outline" className="rounded-none px-6 h-14 border-border hover:bg-foreground hover:text-background font-bold uppercase tracking-wider">
-                  <Link to={`/product/${product.node.handle}`}>
-                    Details <ArrowRight className="ml-2 w-4 h-4" />
-                  </Link>
-                </Button>
-              )}
-              <Button asChild size="lg" variant="outline" className="rounded-none px-6 h-14 border-border hover:bg-foreground hover:text-background font-bold uppercase tracking-wider">
-                <a href="#kits">All Kits</a>
-              </Button>
-            </div>
+          <div className="flex flex-wrap gap-3">
+            <Button asChild size="lg" className="bg-foreground text-background hover:bg-bone rounded-none px-8 h-14 font-bold uppercase tracking-wider">
+              <a href="#kits">
+                Browse Kits <ArrowRight className="ml-2 w-4 h-4" />
+              </a>
+            </Button>
+            <Button asChild size="lg" variant="outline" className="rounded-none px-8 h-14 border-border hover:bg-foreground hover:text-background font-bold uppercase tracking-wider">
+              <a href="#about">ABOUT</a>
+            </Button>
           </div>
 
-          <div className="flex items-center gap-6 md:gap-10 pt-6 font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground border-t border-border">
-            <div className="pt-6"><span className="text-foreground text-2xl font-black block font-display">32-bit</span>Depth</div>
-            <div className="pt-6"><span className="text-foreground text-2xl font-black block font-display">∞</span>Royalty-Free</div>
-            <div className="pt-6"><span className="text-foreground text-2xl font-black block font-display">FLP</span>Ready</div>
-          </div>
-
-          <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground pt-2">
-            By <span className="text-foreground font-semibold">JVVMADEIT</span> — Sound Kits
+          <div className="flex items-center gap-6 md:gap-10 pt-6 font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">
+            <div><span className="text-foreground text-3xl font-black block font-display">808</span>Samples</div>
+            <div><span className="text-foreground text-3xl font-black block font-display">32-bit</span>Depth</div>
+            <div><span className="text-foreground text-3xl font-black block font-display">∞</span>Royalty-Free</div>
           </div>
         </div>
 
-        {/* RIGHT — Product artwork */}
-        <div className="relative animate-fade-up order-1 lg:order-2" style={{ animationDelay: "0.15s" }}>
+        {/* RIGHT — Featured Drop: OASIS */}
+        <div className="relative animate-fade-up" style={{ animationDelay: "0.2s" }}>
           <div className="absolute -inset-4 border border-border" />
-          <div className="absolute top-3 left-3 font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground z-10">/// 001 — OASIS</div>
-          <Link to={product ? `/product/${product.node.handle}` : "#kits"} className="relative block overflow-hidden grain border border-border group">
-            {loading ? (
-              <div className="aspect-square w-full bg-secondary flex items-center justify-center">
-                <Loader2 className="w-6 h-6 animate-spin" />
-              </div>
-            ) : img ? (
-              <img
-                src={img.url}
-                alt={img.altText || product!.node.title}
-                className="w-full h-auto aspect-square object-cover invert-img transition-transform duration-700 group-hover:scale-105"
-              />
-            ) : (
-              <img src={heroFallback} alt="OASIS accent kit" className="w-full h-auto invert-img" />
-            )}
-            <div className="absolute inset-0 scanlines opacity-50 pointer-events-none" />
-            <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background/90 to-transparent flex items-end justify-between">
-              <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-foreground">Accent Kit</span>
-              <span className="font-display font-black text-xl">{price ? `$${parseFloat(price.amount).toFixed(2)}` : ""}</span>
+
+          <div className="relative border border-border bg-card">
+            <div className="flex items-center justify-between px-4 py-2.5 border-b border-border font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
+              <span className="flex items-center gap-2">
+                <span className="inline-block w-2 h-2 bg-foreground animate-pulse" />
+                /// Featured Drop
+              </span>
+              <span>Out Now</span>
             </div>
-          </Link>
+
+            <Link to={product ? `/product/${product.node.handle}` : "#kits"} className="relative block overflow-hidden grain group">
+              {loading ? (
+                <div className="aspect-square w-full bg-secondary flex items-center justify-center">
+                  <Loader2 className="w-6 h-6 animate-spin" />
+                </div>
+              ) : img ? (
+                <img
+                  src={img.url}
+                  alt={img.altText || cleanTitle}
+                  className="w-full h-auto aspect-square object-cover invert-img transition-transform duration-700 group-hover:scale-105"
+                />
+              ) : (
+                <img src={heroFallback} alt="OASIS accent kit" className="w-full h-auto aspect-square object-cover invert-img" />
+              )}
+              <div className="absolute inset-0 scanlines opacity-50 pointer-events-none" />
+            </Link>
+
+            <div className="p-5 space-y-4 border-t border-border">
+              <div className="flex items-start justify-between gap-4">
+                <div>
+                  <h2 className="font-display font-black text-3xl md:text-4xl leading-none uppercase">{cleanTitle}</h2>
+                  <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mt-1.5">Accent Kit</div>
+                </div>
+                <div className="text-right">
+                  <div className="font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">Price</div>
+                  <div className="font-display font-black text-3xl leading-none">
+                    {price ? `$${parseFloat(price.amount).toFixed(2)}` : "$5.00"}
+                  </div>
+                </div>
+              </div>
+
+              <p className="text-sm text-muted-foreground line-clamp-2">
+                {product?.node.description ||
+                  "Melodic accents and phrases — arps, synth stabs, string phrases. 32-bit, royalty-free."}
+              </p>
+
+              <div className="flex gap-2 pt-1">
+                <Button
+                  onClick={handleAdd}
+                  disabled={isLoading || loading || !variant}
+                  className="flex-1 bg-foreground text-background hover:bg-bone rounded-none h-12 font-bold uppercase tracking-wider"
+                >
+                  {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <><Plus className="mr-2 w-4 h-4" />Add to Cart</>}
+                </Button>
+                {product && (
+                  <Button asChild variant="outline" className="rounded-none h-12 border-border hover:bg-foreground hover:text-background font-bold uppercase tracking-wider">
+                    <Link to={`/product/${product.node.handle}`}>
+                      Details <ArrowRight className="ml-2 w-4 h-4" />
+                    </Link>
+                  </Button>
+                )}
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
