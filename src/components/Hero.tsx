@@ -83,7 +83,7 @@ export const Hero = () => {
         </div>
 
         {/* RIGHT — Featured Drop: OASIS */}
-        <div className="relative animate-fade-up max-w-[280px] lg:max-w-[300px] lg:ml-auto" style={{ animationDelay: "0.2s" }}>
+        <div className="relative animate-fade-up max-w-[280px] lg:max-w-[300px] md:ml-auto" style={{ animationDelay: "0.2s" }}>
           <div className="absolute -inset-2 border border-border" />
 
           <div className="relative border border-border bg-card">
