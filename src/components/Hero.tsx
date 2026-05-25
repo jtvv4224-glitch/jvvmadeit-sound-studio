@@ -51,7 +51,7 @@ export const Hero = () => {
       <img src={orb1} alt="" aria-hidden className="absolute top-28 right-[6%] w-32 md:w-44 animate-float opacity-70 invert-img mix-blend-screen pointer-events-none" />
       <img src={orb2} alt="" aria-hidden className="absolute bottom-20 left-[4%] w-28 md:w-40 animate-float-slow opacity-60 mix-blend-screen pointer-events-none" />
 
-      <div className="container relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+      <div className="container relative z-10 grid md:grid-cols-2 gap-12 items-center">
         {/* LEFT — Brand */}
         <div className="space-y-8 animate-fade-up">
           <h1 className="text-6xl md:text-8xl lg:text-[9rem] font-black leading-[0.85] tracking-tighter uppercase">
