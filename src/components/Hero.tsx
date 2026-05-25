@@ -83,11 +83,11 @@ export const Hero = () => {
         </div>
 
         {/* RIGHT — Featured Drop: OASIS */}
-        <div className="relative animate-fade-up" style={{ animationDelay: "0.2s" }}>
-          <div className="absolute -inset-4 border border-border" />
+        <div className="relative animate-fade-up lg:max-w-md lg:ml-auto" style={{ animationDelay: "0.2s" }}>
+          <div className="absolute -inset-3 border border-border" />
 
           <div className="relative border border-border bg-card">
-            <div className="flex items-center justify-between px-4 py-2.5 border-b border-border font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
+            <div className="flex items-center justify-between px-3 py-2 border-b border-border font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
               <span className="flex items-center gap-2">
                 <span className="inline-block w-2 h-2 bg-foreground animate-pulse" />
                 /// Featured Drop
@@ -97,36 +97,36 @@ export const Hero = () => {
 
             <Link to={product ? `/product/${product.node.handle}` : "#kits"} className="relative block overflow-hidden grain group">
               {loading ? (
-                <div className="aspect-square w-full bg-secondary flex items-center justify-center">
-                  <Loader2 className="w-6 h-6 animate-spin" />
+                <div className="aspect-[4/3] w-full bg-secondary flex items-center justify-center">
+                  <Loader2 className="w-5 h-5 animate-spin" />
                 </div>
               ) : img ? (
                 <img
                   src={img.url}
                   alt={img.altText || cleanTitle}
-                  className="w-full h-auto aspect-square object-cover invert-img transition-transform duration-700 group-hover:scale-105"
+                  className="w-full h-auto aspect-[4/3] object-cover invert-img transition-transform duration-700 group-hover:scale-105"
                 />
               ) : (
-                <img src={heroFallback} alt="OASIS accent kit" className="w-full h-auto aspect-square object-cover invert-img" />
+                <img src={heroFallback} alt="OASIS accent kit" className="w-full h-auto aspect-[4/3] object-cover invert-img" />
               )}
               <div className="absolute inset-0 scanlines opacity-50 pointer-events-none" />
             </Link>
 
-            <div className="p-5 space-y-4 border-t border-border">
+            <div className="p-4 space-y-3 border-t border-border">
               <div className="flex items-start justify-between gap-4">
                 <div>
-                  <h2 className="font-display font-black text-3xl md:text-4xl leading-none uppercase">{cleanTitle}</h2>
-                  <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mt-1.5">Accent Kit</div>
+                  <h2 className="font-display font-black text-2xl md:text-3xl leading-none uppercase">{cleanTitle}</h2>
+                  <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mt-1">Accent Kit</div>
                 </div>
                 <div className="text-right">
                   <div className="font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">Price</div>
-                  <div className="font-display font-black text-3xl leading-none">
+                  <div className="font-display font-black text-2xl leading-none">
                     {price ? `$${parseFloat(price.amount).toFixed(2)}` : "$5.00"}
                   </div>
                 </div>
               </div>
 
-              <p className="text-sm text-muted-foreground line-clamp-2">
+              <p className="text-xs text-muted-foreground line-clamp-2">
                 {product?.node.description ||
                   "Melodic accents and phrases — arps, synth stabs, string phrases. 32-bit, royalty-free."}
               </p>
@@ -135,12 +135,12 @@ export const Hero = () => {
                 <Button
                   onClick={handleAdd}
                   disabled={isLoading || loading || !variant}
-                  className="flex-1 bg-foreground text-background hover:bg-bone rounded-none h-12 font-bold uppercase tracking-wider"
+                  className="flex-1 bg-foreground text-background hover:bg-bone rounded-none h-10 font-bold uppercase tracking-wider text-xs"
                 >
                   {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <><Plus className="mr-2 w-4 h-4" />Add to Cart</>}
                 </Button>
                 {product && (
-                  <Button asChild variant="outline" className="rounded-none h-12 border-border hover:bg-foreground hover:text-background font-bold uppercase tracking-wider">
+                  <Button asChild variant="outline" className="rounded-none h-10 border-border hover:bg-foreground hover:text-background font-bold uppercase tracking-wider text-xs">
                     <Link to={`/product/${product.node.handle}`}>
                       Details <ArrowRight className="ml-2 w-4 h-4" />
                     </Link>
