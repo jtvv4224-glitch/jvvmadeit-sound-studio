@@ -16,7 +16,7 @@ const features = [
   {
     icon: ShieldCheck,
     title: "Royalty-Free Forever",
-    desc: "Use in unlimited beats. No splits, no clearances, no drama — yours the second you check out.",
+    desc: "Use in unlimited beats. No splits, no clearances, yours the second you check out.",
     n: "03",
   },
   {
@@ -38,10 +38,10 @@ export const Features = () => (
         <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
           Not another <span className="text-stroke">kit.</span>
         </h2>
-        <p className="mt-6 text-muted-foreground text-lg max-w-xl leading-relaxed">
-          "90% of the time they're just recycled sounds." We've read every thread. That's why we built these
-          differently.
-        </p>
+      <p className="mt-6 text-muted-foreground text-lg max-w-xl leading-relaxed">
+        "90% of the time they're just recycled sounds." We've read every comment about your drum kits sounding like the
+        same recycled Metro Boomin kit from 2016. That's why we built these differently.
+      </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border-t border-l border-border">
         {features.map((f, i) => (
