@@ -22,13 +22,13 @@ export const ProductGrid = () => {
       <div className="container">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 pb-6 border-b border-border">
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">/// 01 — Catalog</div>
+            <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">/// 01 — The Kits</div>
             <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
-              The <span className="text-stroke">Catalog</span>
+              Your <span className="text-stroke">Edge.</span>
             </h2>
           </div>
           <p className="text-muted-foreground max-w-md text-sm md:text-base">
-            Every kit is built and mixed by jvvmadeit — sampled, layered, and ready to load.
+            Small, focused, and built to actually get used. Every sound sourced, layered, and processed by JVV — not pulled from a sample pack you already own.
           </p>
         </div>
 
