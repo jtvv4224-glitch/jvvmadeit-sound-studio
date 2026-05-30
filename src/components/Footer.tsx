@@ -2,7 +2,7 @@ import { Instagram, Youtube } from "lucide-react";
 
 const TikTokIcon = () => (
   <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.17 8.17 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"/>
+    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.17 8.17 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z" />
   </svg>
 );
 
@@ -21,22 +21,41 @@ export const Footer = () => (
           <span className="font-display font-black text-lg uppercase tracking-wider">JVVMADEIT</span>
         </div>
         <p className="text-sm text-muted-foreground max-w-xs">
-          Trap producer from Milwaukee, WI. Every kit sourced and built from scratch — no Splice, no recycled samples. Mixed at 32-bit and placement-ready.
+          Trap producer from Milwaukee, WI. Every kit sourced and built from scratch — no Splice, no recycled samples.
+          Mixed at 32-bit and placement-ready.
         </p>
       </div>
       <div>
         <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">/// Catalog</div>
         <ul className="space-y-2 text-sm uppercase font-medium">
-          <li><a href="#kits" className="hover:text-foreground text-muted-foreground transition-colors">Drum Kits</a></li>
-          <li><a href="#kits" className="hover:text-foreground text-muted-foreground transition-colors">Accent Kits</a></li>
-          <li><a href="#kits" className="hover:text-foreground text-muted-foreground transition-colors">Melody Loops</a></li>
+          <li>
+            <a href="#kits" className="hover:text-foreground text-muted-foreground transition-colors">
+              Drum Kits
+            </a>
+          </li>
+          <li>
+            <a href="#kits" className="hover:text-foreground text-muted-foreground transition-colors">
+              Accent Kits
+            </a>
+          </li>
+          <li>
+            <a href="#kits" className="hover:text-foreground text-muted-foreground transition-colors">
+              Melody Loops
+            </a>
+          </li>
         </ul>
       </div>
       <div>
         <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">/// Connect</div>
         <div className="flex gap-2">
           {socials.map(({ icon: Icon, href }, i) => (
-            <a key={i} href={href} target="_blank" rel="noopener noreferrer" className="w-10 h-10 border border-border flex items-center justify-center hover:bg-foreground hover:text-background transition-colors">
+            <a
+              key={i}
+              href={href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-10 h-10 border border-border flex items-center justify-center hover:bg-foreground hover:text-background transition-colors"
+            >
               <Icon className="w-4 h-4" />
             </a>
           ))}
@@ -45,7 +64,7 @@ export const Footer = () => (
     </div>
     <div className="container mt-12 pt-6 border-t border-border flex flex-col md:flex-row justify-between gap-4 text-[10px] font-mono text-muted-foreground uppercase tracking-[0.25em]">
       <div>© 2026 JVVMADEIT /// All Rights Reserved</div>
-      <div>Sounds nobody else has. 100% royalty-free.</div>
+      <div>Sounds nobody else has, 100% royalty-free.</div>
     </div>
   </footer>
 );
