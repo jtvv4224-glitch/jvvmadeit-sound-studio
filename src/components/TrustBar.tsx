@@ -9,19 +9,19 @@
 const objections = [
   {
     n: "01",
-    fear: '"I've been burned by kits before."',
+    fear: "\"I've been burned by kits before.\"",
     answer:
       "Every kit has audio demos so you hear the sounds in context before you buy. No guessing. No regret.",
   },
   {
     n: "02",
-    fear: '"I already have 800GB of sounds."',
+    fear: "\"I already have 800GB of sounds.\"",
     answer:
       "More sounds won't fix the problem. A tight kit of sounds you've never heard before will. That's the whole point.",
   },
   {
     n: "03",
-    fear: '"These are probably just renamed Splice samples."',
+    fear: "\"These are probably just renamed Splice samples.\"",
     answer:
       "They're not. Built from scratch, hardware-processed, and exclusive to this store. If it ever shows up on Splice, it gets pulled.",
   },
