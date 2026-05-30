@@ -1,10 +1,30 @@
-import { Zap, Headphones, Infinity as InfIcon, Download } from "lucide-react";
+import { ShieldCheck, Fingerprint, Zap, Download } from "lucide-react";
 
 const features = [
-  { icon: Zap, title: "Instant Download", desc: "Files hit your inbox the second checkout clears. No wait, no email delays.", n: "01" },
-  { icon: Headphones, title: "Mixed & Ready", desc: "Everything's mixed at 32-bit. Drop it in your session and go.", n: "02" },
-  { icon: InfIcon, title: "Royalty-Free", desc: "Use in unlimited beats. No splits, no clearances — yours forever.", n: "03" },
-  { icon: Download, title: "Lifetime Access", desc: "Re-download any kit from your account whenever you need it.", n: "04" },
+  {
+    icon: Fingerprint,
+    title: "Sounds Nobody Else Has",
+    desc: "Every sample is sourced and built by JVV — not pulled from Splice, not a renamed file from 2008. If you've heard it before, it won't be here.",
+    n: "01",
+  },
+  {
+    icon: Zap,
+    title: "Mixed & Ready to Cook",
+    desc: "Drop it straight into your FLP. No dead air before hits, no over-processed garbage that fights your mix. These sit right.",
+    n: "02",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Royalty-Free Forever",
+    desc: "Use in unlimited beats. No splits, no clearances, no drama — yours the second you check out.",
+    n: "03",
+  },
+  {
+    icon: Download,
+    title: "Small Kit. Big Results.",
+    desc: "You don't need 800GB. You need the right 200 sounds. Every kit is tight on purpose — so you actually use it instead of scrolling forever.",
+    n: "04",
+  },
 ];
 
 export const Features = () => (
@@ -14,8 +34,11 @@ export const Features = () => (
       <div className="max-w-3xl mb-16">
         <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">/// 02 — Why JVV</div>
         <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
-          What you <span className="text-stroke">get.</span>
+          Not another <span className="text-stroke">kit.</span>
         </h2>
+        <p className="mt-6 text-muted-foreground text-lg max-w-xl leading-relaxed">
+          "90% of the time they're just recycled sounds." We've read every thread. That's why we built these differently.
+        </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border-t border-l border-border">
         {features.map((f, i) => (
