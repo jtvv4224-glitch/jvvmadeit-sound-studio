@@ -54,14 +54,20 @@ export const Hero = () => {
       <div className="container relative z-10 grid md:grid-cols-2 gap-12 items-center">
         {/* LEFT — Brand */}
         <div className="space-y-8 animate-fade-up">
+          <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
+            /// Not on Splice. Not recycled. Not for everyone.
+          </div>
+
           <h1 className="text-6xl md:text-8xl lg:text-[9rem] font-black leading-[0.85] tracking-tighter uppercase">
-            JVVMADEIT
+            Sounds
             <br />
-            <span className="text-stroke">Sound Kits</span>
+            <span className="text-stroke">Nobody</span>
+            <br />
+            Else Has.
           </h1>
 
           <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
-            Trap drum kits, melody loops and accents by <span className="text-foreground font-semibold">JVVMADEIT</span>, mixed and ready to load into your FLP.
+            Every kit built from scratch by <span className="text-foreground font-semibold">JVVMADEIT</span> — sampled, layered, hardware-processed, and mixed at 32-bit. If you've heard it on Splice, it's not here.
           </p>
 
           <div className="flex flex-wrap gap-3">
@@ -71,12 +77,12 @@ export const Hero = () => {
               </a>
             </Button>
             <Button asChild size="lg" variant="outline" className="rounded-none px-8 h-14 border-border hover:bg-foreground hover:text-background font-bold uppercase tracking-wider">
-              <a href="#about">ABOUT</a>
+              <a href="#about">Why JVV?</a>
             </Button>
           </div>
 
           <div className="flex items-center gap-6 md:gap-10 pt-6 font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">
-            <div><span className="text-foreground text-3xl font-black block font-display">808</span>Samples</div>
+            <div><span className="text-foreground text-3xl font-black block font-display">0%</span>Splice</div>
             <div><span className="text-foreground text-3xl font-black block font-display">32-bit</span>Depth</div>
             <div><span className="text-foreground text-3xl font-black block font-display">∞</span>Royalty-Free</div>
           </div>
