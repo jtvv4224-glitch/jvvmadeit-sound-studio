@@ -62,7 +62,7 @@ export const ProductCard = ({ product, index = 0 }: { product: ShopifyProduct; i
             {product.node.title}
           </h3>
           <p className="text-sm text-muted-foreground line-clamp-2 min-h-[2.5rem]">
-            {product.node.description || "Trap drum kit by JVVMADEIT."}
+            {product.node.description || "Hard-hitting sounds built from scratch. Not on Splice. Not recycled."}
           </p>
           <div className="flex items-center justify-between pt-2 border-t border-border">
             <div>
