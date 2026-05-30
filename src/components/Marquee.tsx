@@ -1,4 +1,4 @@
-const items = ["TRAP", "808", "DRILL", "PLUGGNB", "DARK TRAP", "RAGE", "MELODIC TRAP", "HARD TRAP"];
+const items = ["NOT ON SPLICE", "PLACEMENT READY", "0% RECYCLED", "BUILT DIFFERENT", "HARD-HITTING DRUMS", "YOUR SOUND SELECTION EDGE", "INDUSTRY QUALITY", "COOK UP SOMETHING UNIQUE"];
 
 export const Marquee = () => (
   <div className="relative py-6 border-y border-border overflow-hidden bg-foreground text-background">
