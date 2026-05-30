@@ -31,12 +31,12 @@ const Index = () => {
       <ProductGrid />
 
       {/* Banner 2 — between product grid and features */}
-      <section className="relative border-t border-b border-border overflow-hidden max-h-[140px]">
+      <section className="relative border-t border-b border-border overflow-hidden max-h-[80px]">
         <img
           src={bannerTypeBeat}
           alt="Don't sound like a type beat producer"
           loading="lazy"
-          className="w-full h-full object-cover"
+          className="w-full h-full object-contain"
         />
       </section>
 
