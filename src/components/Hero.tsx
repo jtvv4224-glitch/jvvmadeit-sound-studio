@@ -68,15 +68,11 @@ export const Hero = () => {
         {/* LEFT — Brand */}
         <div className="space-y-8 animate-fade-up">
           <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
-            /// Not on Splice, not recycled.
+            /// Not on Splice, not recycled
           </div>
 
-          <h1 className="text-6xl md:text-8xl lg:text-[9rem] font-black leading-[0.85] tracking-tighter uppercase">
-            Sounds
-            <br />
-            <span className="text-stroke">Nobody</span>
-            <br />
-            Else Has.
+          <h1 className="text-6xl md:text-8xl lg:text-[9rem] font-black leading-[0.85] tracking-tighter uppercase whitespace-pre-line">
+            SOUNDS{"\n"}NOBODY{"\n"}ELSE HAS
           </h1>
 
           <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
@@ -106,13 +102,14 @@ export const Hero = () => {
 
           <div className="flex items-center gap-6 md:gap-10 pt-6 font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">
             <div>
-              <span className="text-foreground text-3xl font-black block font-display">0%</span>Splice
+              <span className="text-foreground text-3xl font-black block font-display">0%</span>
+              RECYCLED
             </div>
             <div>
               <span className="text-foreground text-3xl font-black block font-display">32-bit</span>Depth
             </div>
             <div>
-              <span className="text-foreground text-3xl font-black block font-display">∞</span>Royalty-Free
+              <span className="text-foreground text-3xl font-black block font-display">100%</span>Royalty-Free
             </div>
           </div>
         </div>
