@@ -21,7 +21,7 @@ export const Footer = () => (
           <span className="font-display font-black text-lg uppercase tracking-wider">JVVMADEIT</span>
         </div>
         <p className="text-sm text-muted-foreground max-w-xs">
-          Trap producer & sound designer from Milwaukee, WI. Kits built from scratch, mixed at 32-bit.
+          Trap producer from Milwaukee, WI. Every kit sourced and built from scratch — no Splice, no recycled samples. Mixed at 32-bit and placement-ready.
         </p>
       </div>
       <div>
@@ -45,7 +45,7 @@ export const Footer = () => (
     </div>
     <div className="container mt-12 pt-6 border-t border-border flex flex-col md:flex-row justify-between gap-4 text-[10px] font-mono text-muted-foreground uppercase tracking-[0.25em]">
       <div>© 2026 JVVMADEIT /// All Rights Reserved</div>
-      <div>All kits 100% royalty-free.</div>
+      <div>Sounds nobody else has. 100% royalty-free.</div>
     </div>
   </footer>
 );
