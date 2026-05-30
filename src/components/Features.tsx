@@ -9,8 +9,8 @@ const features = [
   },
   {
     icon: Zap,
-    title: "Mixed & Ready to Cook",
-    desc: "Drop it straight into your FLP. No dead air before hits, no over-processed garbage that fights your mix. These sit right.",
+    title: "Mixed & Ready to cook up",
+    desc: "Drop it straight into your FLP",
     n: "02",
   },
   {
