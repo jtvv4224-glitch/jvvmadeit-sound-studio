@@ -80,8 +80,8 @@ export const Hero = () => {
           </h1>
 
           <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
-            Every kit built from scratch by <span className="text-foreground font-semibold">JVVMADEIT</span> — sampled,
-            layered, hardware-processed, and mixed at 32-bit. If you've heard it on Splice, it's not here.
+            Every kit built from scratch by <span className="text-foreground font-semibold">JVVMADEIT</span>, sampled,
+            layered, and mixed at 32-bit wav quality. If you've heard it on Splice or Youtube, it's not here.
           </p>
 
           <div className="flex flex-wrap gap-3">
@@ -100,7 +100,7 @@ export const Hero = () => {
               variant="outline"
               className="rounded-none px-8 h-14 border-border hover:bg-foreground hover:text-background font-bold uppercase tracking-wider"
             >
-              <a href="#about">Why JVV?</a>
+              <a href="#about">Why JVVMADEIT?</a>
             </Button>
           </div>
 
