@@ -18,7 +18,7 @@ export const Hero = () => {
   useEffect(() => {
     (async () => {
       try {
-        const data = await storefrontApiRequest(STOREFRONT_QUERY, { first: 1, query: "title:OASIS*" });
+        const data = await storefrontApiRequest(STOREFRONT_QUERY, { first: 1, query: "title:COSMOS*" });
         setProduct(data?.data?.products?.edges?.[0] || null);
       } catch (e) {
         console.error(e);
@@ -31,7 +31,7 @@ export const Hero = () => {
   const variant = product?.node.variants.edges[0]?.node;
   const img = product?.node.images.edges[0]?.node;
   const price = product?.node.priceRange.minVariantPrice;
-  const cleanTitle = product?.node.title?.replace(/^DRUM KIT\s*[-—]\s*/i, "") || "OASIS";
+  const cleanTitle = product?.node.title?.replace(/^DRUM KIT\s*[-—]\s*/i, "") || "COSMOS";
 
   const handleAdd = async () => {
     if (!product || !variant) return;
@@ -147,7 +147,7 @@ export const Hero = () => {
               ) : (
                 <img
                   src={heroFallback}
-                  alt="OASIS accent kit"
+                  alt="COSMOS drum kit"
                   className="w-full h-auto aspect-square object-cover invert-img"
                 />
               )}
