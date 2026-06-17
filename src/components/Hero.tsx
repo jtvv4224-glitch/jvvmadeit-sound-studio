@@ -31,7 +31,7 @@ export const Hero = () => {
   const variant = product?.node.variants.edges[0]?.node;
   const img = product?.node.images.edges[0]?.node;
   const price = product?.node.priceRange.minVariantPrice;
-  const cleanTitle = product?.node.title?.replace(/^ACCENT KIT\s*[-—]\s*/i, "") || "OASIS";
+  const cleanTitle = product?.node.title?.replace(/^DRUM KIT\s*[-—]\s*/i, "") || "OASIS";
 
   const handleAdd = async () => {
     if (!product || !variant) return;
@@ -159,7 +159,7 @@ export const Hero = () => {
                 <div>
                   <h2 className="font-display font-black text-lg leading-none uppercase">{cleanTitle}</h2>
                   <div className="font-mono text-[9px] uppercase tracking-[0.25em] text-muted-foreground mt-0.5">
-                    Accent Kit
+                    Drum Kit
                   </div>
                 </div>
                 <div className="text-right">
