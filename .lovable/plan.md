@@ -1,17 +1,8 @@
-## Set JV logo as favicon
+Add an audio player to the COSMOS DRUM KIT product page (`/product/cosmos-drum-kit`) that plays the uploaded `neon.mp3` demo, labeled "NEON - MADE WITH THIS KIT".
 
-Replace the default Lovable favicon with the uploaded glowing "JV" logo so it shows in browser tabs and bookmarks.
+**Plan:**
+1. **Asset upload** — Upload `neon.mp3` via `lovable-assets` to create a CDN asset pointer at `src/assets/neon.mp3.asset.json`.
+2. **Component** — Import the neon asset and add a styled `<audio>` element (with custom play/pause controls matching the site's dark minimal aesthetic) directly into `src/pages/ProductDetail.tsx`.
+3. **Conditional placement** — Render the audio player only when the current product title or handle matches the COSMOS DRUM KIT, positioned between the product description and the Add to Cart button.
 
-### Steps
-1. Copy the uploaded image to `public/favicon.png`.
-2. Delete the existing `public/favicon.ico` (browsers auto-request `/favicon.ico` and it would override the new one).
-3. Update `index.html` to reference the new favicon:
-   ```html
-   <link rel="icon" href="/favicon.png" type="image/png">
-   ```
-4. Also update the apple-touch-icon and og:image references if they currently point at the old favicon, so the JV mark is used consistently across tab, iOS home screen, and link previews.
-
-### Notes
-- The image is 500x500, square, with a black background — works well at small tab sizes since the bright "JV" reads clearly even at 16x16.
-- No code or design changes elsewhere on the site.
-- After publish, you may need to hard-refresh (Cmd/Ctrl+Shift+R) to see the new favicon since browsers cache it aggressively.
+This keeps the change scoped to a single product page with no new routes or backend changes.

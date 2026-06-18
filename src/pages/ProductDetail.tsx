@@ -4,9 +4,11 @@ import { ArrowLeft, Loader2, Plus } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { AudioPlayer } from "@/components/AudioPlayer";
 import { PRODUCT_BY_HANDLE_QUERY, storefrontApiRequest } from "@/lib/shopify";
 import { useCartStore } from "@/stores/cartStore";
 import { toast } from "sonner";
+import neonAsset from "@/assets/neon.mp3.asset.json";
 
 const ProductDetail = () => {
   const { handle } = useParams();
@@ -67,6 +69,9 @@ const ProductDetail = () => {
                 {parseFloat(product.priceRange.minVariantPrice.amount).toFixed(2)}
               </div>
               <p className="text-muted-foreground leading-relaxed text-lg border-t border-border pt-6">{product.description || "Drum kit by JVVMADEIT."}</p>
+              {(product.handle?.toLowerCase().includes("cosmos") || product.title?.toLowerCase().includes("cosmos")) && (
+                <AudioPlayer src={neonAsset.url} label="NEON - MADE WITH THIS KIT" />
+              )}
               <Button onClick={handleAdd} disabled={isLoading || !variant} size="lg" className="rounded-none h-14 px-8 bg-foreground text-background hover:bg-bone font-bold uppercase tracking-wider">
                 {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <><Plus className="w-5 h-5 mr-2" />Add to Cart</>}
               </Button>
