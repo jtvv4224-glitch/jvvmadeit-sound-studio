@@ -17,13 +17,13 @@ const objections = [
     n: "02",
     fear: "\"I already have 800GB of sounds.\"",
     answer:
-      "More sounds won't fix the problem. A tight kit of sounds you've never heard before will. That's the whole point.",
+      "More sounds won't fix the problem. A tight kit of sounds that actually fit your process will. That's the whole point.",
   },
   {
     n: "03",
-    fear: "\"These are probably just renamed Splice samples.\"",
+    fear: "\"Will this work for my sound?\"",
     answer:
-      "They're not. Built from scratch, hardware-processed, and exclusive to this store. If it ever shows up on Splice, it gets pulled.",
+      "Listen before you buy. Every kit is demoed so you know exactly what you're getting — and whether it fits where you're going.",
   },
 ];
 
@@ -35,7 +35,7 @@ export const TrustBar = () => (
           /// 03 — Real Talk
         </div>
         <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
-          We know what <span className="text-stroke">you're thinking.</span>
+          We know what <span className="text-stroke">you need.</span>
         </h2>
       </div>
 
