@@ -1,27 +1,27 @@
-import { ShieldCheck, Fingerprint, Zap, Download } from "lucide-react";
+import { ShieldCheck, Fingerprint, Zap, Download, Layers } from "lucide-react";
 
 const features = [
   {
     icon: Fingerprint,
-    title: "Sounds Nobody Else Has",
-    desc: "Every sample is sourced and built by jvvmadeit, not pulled from anywhere else, not a renamed file from 2008. If you've heard it before, it won't be here.",
+    title: "Sounds with identity",
+    desc: "Every sample is sourced and processed by JVVMADEIT. Built to give your record a signature, not blend into the feed.",
     n: "01",
   },
   {
     icon: Zap,
-    title: "Mixed & Ready to cook up",
-    desc: "Drop it straight into your FLP",
+    title: "Mixed & ready to cook",
+    desc: "Drop straight into your FLP or DAW of choice. Levels are set, tones are dialed — start writing immediately.",
     n: "02",
   },
   {
-    icon: ShieldCheck,
-    title: "Royalty-Free Forever",
-    desc: "Use in unlimited beats. No splits, no clearances, yours the second you check out.",
+    icon: Layers,
+    title: "Crafted from scratch",
+    desc: "No free pack sourcing, no renamed files. Every sound went through a real process before it made the cut.",
     n: "03",
   },
   {
     icon: Download,
-    title: "Small Kit. Big Results.",
+    title: "Small kit. Big results.",
     desc: "You don't need 800GB. You need the right 200 sounds. Every kit is tight on purpose — so you actually use it instead of scrolling forever.",
     n: "04",
   },
@@ -36,11 +36,10 @@ export const Features = () => (
           /// 02 — Why JVV
         </div>
         <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
-          Not another <span className="text-stroke">kit.</span>
+          Built to <span className="text-stroke">be used.</span>
         </h2>
       <p className="mt-6 text-muted-foreground text-lg max-w-xl leading-relaxed">
-        "90% of the time they're just recycled sounds." We've read every comment about your drum kits sounding like the
-        same recycled Metro Boomin kit from 2016. That's why we built these differently.
+        Every kit here is tight, processed, and ready to drop into a session. Sounds that work for the record you're actually trying to make.
       </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border-t border-l border-border">
