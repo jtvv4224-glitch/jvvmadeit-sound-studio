@@ -11,9 +11,8 @@ export const Navbar = () => (
         <span className="font-display font-black text-lg uppercase tracking-wider">JVVMADEIT</span>
       </Link>
       <nav className="hidden md:flex items-center gap-8 text-xs font-mono uppercase tracking-[0.25em] text-muted-foreground">
-        <a href="#kits" className="hover:text-foreground transition-colors">Kits</a>
-        <a href="#about" className="hover:text-foreground transition-colors">About</a>
-        <a href="#contact" className="hover:text-foreground transition-colors">Contact</a>
+        <Link to="/#kits" className="hover:text-foreground transition-colors">Kits</Link>
+        <Link to="/beats" className="hover:text-foreground transition-colors">Beats</Link>
       </nav>
       <CartDrawer />
     </div>
