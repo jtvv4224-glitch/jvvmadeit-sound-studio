@@ -22,13 +22,13 @@ export const ProductGrid = () => {
       <div className="container">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 pb-6 border-b border-border">
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">/// 01 — The Kits</div>
+            <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">/// 01 : The Kits</div>
             <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
               Your <span className="text-stroke">Edge.</span>
             </h2>
           </div>
           <p className="text-muted-foreground max-w-md text-sm md:text-base">
-            Small, focused, and built to actually get used. Every sound sourced, layered, and processed by JVVMADEIT — not pulled off Splice.
+            Small, focused, and built to actually get used. Every sound sourced, layered, and processed by JVVMADEIT. Not pulled off Splice.
           </p>
         </div>
 
