@@ -21,8 +21,7 @@ export const Footer = () => (
           <span className="font-display font-black text-lg uppercase tracking-wider">JVVMADEIT</span>
         </div>
         <p className="text-sm text-muted-foreground max-w-xs">
-          Trap producer from Milwaukee, WI. Every kit sourced and built from scratch. Mixed at 32-bit and
-          placement-ready.
+          Trap producer from Milwaukee, WI. Every kit sourced and built from scratch. Mixed at 32-bit.
         </p>
       </div>
       <div>
