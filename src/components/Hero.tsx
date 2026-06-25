@@ -31,7 +31,7 @@ export const Hero = () => {
   const variant = product?.node.variants.edges[0]?.node;
   const img = product?.node.images.edges[0]?.node;
   const price = product?.node.priceRange.minVariantPrice;
-  const cleanTitle = product?.node.title?.replace(/^DRUM KIT\s*[-—]\s*/i, "") || "COSMOS";
+  const cleanTitle = product?.node.title?.replace(/^DRUM KIT\s*[-:]\s*/i, "") || "COSMOS";
 
   const handleAdd = async () => {
     if (!product || !variant) return;
@@ -65,7 +65,7 @@ export const Hero = () => {
       />
 
       <div className="container relative z-10 grid md:grid-cols-2 gap-12 items-center">
-        {/* LEFT — Brand */}
+        {/* LEFT : Brand */}
         <div className="space-y-8 animate-fade-up">
           <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
             /// Not on Splice, not recycled
@@ -76,7 +76,7 @@ export const Hero = () => {
           </h1>
 
           <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
-            Every kit built from scratch by <span className="text-foreground font-semibold">JVVMADEIT</span> — sampled,
+            Every kit built from scratch by <span className="text-foreground font-semibold">JVVMADEIT</span>, sampled,
             layered, and mixed to 32-bit wav. If you've heard it on Splice or YouTube, it's not here.
           </p>
 
@@ -114,7 +114,7 @@ export const Hero = () => {
           </div>
         </div>
 
-        {/* RIGHT — Featured Drop: OASIS */}
+        {/* RIGHT : Featured Drop: OASIS */}
         <div
           className="relative animate-fade-up max-w-[280px] lg:max-w-[300px] md:ml-auto"
           style={{ animationDelay: "0.2s" }}
