@@ -4,7 +4,7 @@ const features = [
   {
     icon: Fingerprint,
     title: "Sounds with identity",
-    desc: "Every sample is sourced and processed by JVVMADEIT. Built to give your record a signature, not blend into the feed.",
+    desc: "Every sample is sourced and processed by JVVMADEIT. Sounds that make your record stand out, not disappear into the feed.",
     n: "01",
   },
   {
@@ -15,7 +15,7 @@ const features = [
   },
   {
     icon: Layers,
-    title: "Crafted from scratch",
+    title: "Built from scratch",
     desc: "No free pack sourcing, no renamed files. Every sound went through a real process before it made the cut.",
     n: "03",
   },
@@ -39,7 +39,7 @@ export const Features = () => (
           Built to <span className="text-stroke">be used.</span>
         </h2>
       <p className="mt-6 text-muted-foreground text-lg max-w-xl leading-relaxed">
-        Every kit here is tight, processed, and ready to drop into a session. Sounds that work for the record you're actually trying to make.
+        Every kit here is tight, processed, and ready to drop into a session. Sounds that fit the record you're actually making.
       </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border-t border-l border-border">
