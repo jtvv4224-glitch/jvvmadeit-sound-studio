@@ -17,13 +17,13 @@ const licensePoints = [
     icon: Music2,
     n: "02",
     title: "Mixed with your vocal in mind",
-    desc: "Arrangements with space built in — so your voice sits in the pocket instead of fighting the track.",
+    desc: "Arrangements with space built in, so your voice sits in the pocket instead of fighting the track.",
   },
   {
     icon: Layers,
     n: "03",
     title: "Made, not mass-produced",
-    desc: "Every production here went through real decisions — sound selection, arrangement, feel. Nothing is filler.",
+    desc: "Every production here went through real decisions: sound selection, arrangement, feel. Nothing is filler.",
   },
 ];
 
@@ -58,20 +58,20 @@ const Beats = () => {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-border">
             <div>
               <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">
-                /// 02 — The Beats
+                /// 02 : The Beats
               </div>
               <h1 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
                 Find Your <span className="text-stroke">Sound.</span>
               </h1>
             </div>
             <p className="text-muted-foreground max-w-md text-sm md:text-base leading-relaxed">
-              Productions from JVVMADEIT — mixed with your vocal in mind, and licensed clean so your release stays yours.
+              Productions from JVVMADEIT, mixed with your vocal in mind, and licensed clean so your release stays yours.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Trust signals — licensing & vocal-friendliness */}
+      {/* Trust signals : licensing & vocal-friendliness */}
       <section className="relative border-b border-border grain">
         <div className="container">
           <div className="grid grid-cols-1 md:grid-cols-3 border-t border-l border-border">
@@ -105,7 +105,7 @@ const Beats = () => {
               </h2>
             </div>
             <p className="text-muted-foreground text-sm max-w-xs">
-              Buy outright or lease. Either way — yours the second you check out.
+              Buy outright or lease. Either way, yours the second you check out.
             </p>
           </div>
 
@@ -141,7 +141,7 @@ const Beats = () => {
               /// Every beat. Clean license. No surprises after upload.
             </p>
             <p className="text-muted-foreground text-xs max-w-sm text-right leading-relaxed">
-              Every purchase comes with a clear licensing agreement — no fine print that puts the risk on you.
+              Every purchase comes with a clear licensing agreement. No fine print that puts the risk on you.
             </p>
           </div>
         </div>
