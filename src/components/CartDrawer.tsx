@@ -34,7 +34,7 @@ export const CartDrawer = () => {
         <SheetHeader>
           <SheetTitle className="font-display text-3xl uppercase tracking-tight">Your Cart</SheetTitle>
           <SheetDescription className="font-mono text-[10px] uppercase tracking-[0.25em]">
-            {totalItems === 0 ? "/// EMPTY — 00 items" : `/// ${String(totalItems).padStart(2, "0")} items`}
+            {totalItems === 0 ? "/// EMPTY : 00 items" : `/// ${String(totalItems).padStart(2, "0")} items`}
           </SheetDescription>
         </SheetHeader>
         <div className="flex flex-col flex-1 pt-6 min-h-0">
