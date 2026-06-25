@@ -1,5 +1,5 @@
 /**
- * TrustBar — VOC-informed objection crusher.
+ * TrustBar : VOC-informed objection crusher.
  * Addresses the three biggest purchase blockers identified in research:
  * 1. "90% of kits are recycled" skepticism
  * 2. Kit fatigue / already own too many sounds
@@ -11,19 +11,19 @@ const objections = [
     n: "01",
     fear: "\"I've been burned by kits before.\"",
     answer:
-      "Every kit has audio demos so you hear the sounds in context before you buy. No guessing. No regret.",
+      "Every kit has audio demos so you hear the sounds in context before you buy, no guessing, no regret.",
   },
   {
     n: "02",
     fear: "\"I already have 800GB of sounds.\"",
     answer:
-      "More sounds won't fix the problem. A tight kit that actually fits your process will.",
+      "More sounds won't fix the problem, a tight kit that actually fits your process will.",
   },
   {
     n: "03",
     fear: "\"Will this work for my sound?\"",
     answer:
-      "Listen before you buy. Every kit is demoed so you know exactly what you're getting — and whether it fits where you're going.",
+      "Listen before you buy. Every kit is demoed so you know exactly what you're getting, and whether it fits where you're going.",
   },
 ];
 
@@ -32,7 +32,7 @@ export const TrustBar = () => (
     <div className="container">
       <div className="max-w-3xl mb-16">
         <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">
-          /// 03 — Real Talk
+          /// 03 : Real Talk
         </div>
         <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
           Yeah, we <span className="text-stroke">heard you.</span>
