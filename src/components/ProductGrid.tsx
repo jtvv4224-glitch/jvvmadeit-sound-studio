@@ -28,7 +28,7 @@ export const ProductGrid = () => {
             </h2>
           </div>
           <p className="text-muted-foreground max-w-md text-sm md:text-base">
-            Small, focused, and built to actually get used. Every sound sourced, layered, and processed by JVVMADEIT, not pulled from a sample pack you already own.
+            Small, focused, and built to actually get used. Every sound sourced, layered, and processed by JVVMADEIT — not pulled off Splice.
           </p>
         </div>
 
