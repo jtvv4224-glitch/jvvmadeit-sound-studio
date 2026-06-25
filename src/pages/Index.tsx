@@ -18,7 +18,7 @@ const Index = () => {
       <Hero />
       <Marquee />
 
-      {/* Banner 1 — between marquee and product grid */}
+      {/* Banner 1 : between marquee and product grid */}
       <section className="relative border-t border-b border-border flex justify-center py-4">
         <img
           src={bannerRefuse}
@@ -30,7 +30,7 @@ const Index = () => {
 
       <ProductGrid />
 
-      {/* Banner 2 — between product grid and features */}
+      {/* Banner 2 : between product grid and features */}
       <section className="relative border-t border-b border-border flex justify-center py-4">
         <img
           src={bannerTypeBeat}
