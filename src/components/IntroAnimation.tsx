@@ -22,7 +22,7 @@ export const IntroAnimation = () => {
       aria-hidden
     >
       <div className="absolute top-6 left-6 font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground intro-fade-in">
-        /// 0001 — Loading
+        /// 0001 : Loading
       </div>
       <div className="absolute bottom-6 right-6 font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground intro-fade-in">
         JVVMADEIT © 2026
