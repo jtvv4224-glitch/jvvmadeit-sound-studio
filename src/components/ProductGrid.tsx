@@ -10,7 +10,7 @@ export const ProductGrid = () => {
   useEffect(() => {
     (async () => {
       try {
-        const data = await storefrontApiRequest(STOREFRONT_QUERY, { first: 20, query: null });
+        const data = await storefrontApiRequest(STOREFRONT_QUERY, { first: 20, query: "-product_type:Beat -tag:beat -tag:beats" });
         setProducts(data?.data?.products?.edges || []);
       } catch (e) { console.error(e); }
       finally { setLoading(false); }
