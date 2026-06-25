@@ -22,7 +22,7 @@ const licensePoints = [
   {
     icon: Layers,
     n: "03",
-    title: "Crafted, not churned out",
+    title: "Made, not mass-produced",
     desc: "Every production here went through real decisions — sound selection, arrangement, feel. Nothing is filler.",
   },
 ];
@@ -65,7 +65,7 @@ const Beats = () => {
               </h1>
             </div>
             <p className="text-muted-foreground max-w-md text-sm md:text-base leading-relaxed">
-              Productions from JVVMADEIT — built with intention, mixed with your vocal in mind, and licensed clean so your release stays yours.
+              Productions from JVVMADEIT — mixed with your vocal in mind, and licensed clean so your release stays yours.
             </p>
           </div>
         </div>
