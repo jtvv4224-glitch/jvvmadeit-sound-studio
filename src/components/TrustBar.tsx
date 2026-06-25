@@ -17,7 +17,7 @@ const objections = [
     n: "02",
     fear: "\"I already have 800GB of sounds.\"",
     answer:
-      "More sounds won't fix the problem. A tight kit of sounds that actually fit your process will. That's the whole point.",
+      "More sounds won't fix the problem. A tight kit that actually fits your process will.",
   },
   {
     n: "03",
@@ -35,7 +35,7 @@ export const TrustBar = () => (
           /// 03 — Real Talk
         </div>
         <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
-          We know what <span className="text-stroke">you need.</span>
+          Yeah, we <span className="text-stroke">heard you.</span>
         </h2>
       </div>
 
