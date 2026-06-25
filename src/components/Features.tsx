@@ -10,7 +10,7 @@ const features = [
   {
     icon: Zap,
     title: "Mixed & ready to cook",
-    desc: "Drop straight into your FLP or DAW of choice. Levels are set, tones are dialed — start writing immediately.",
+    desc: "Drop straight into your FLP or DAW of choice. Levels are set, tones are dialed. Start writing immediately.",
     n: "02",
   },
   {
@@ -22,7 +22,7 @@ const features = [
   {
     icon: Download,
     title: "Small kit. Big results.",
-    desc: "You don't need 800GB. You need the right 200 sounds. Every kit is tight on purpose — so you actually use it instead of scrolling forever.",
+    desc: "You don't need 800GB. You need the right 200 sounds. Every kit is tight on purpose, so you actually use it instead of scrolling forever.",
     n: "04",
   },
 ];
@@ -33,7 +33,7 @@ export const Features = () => (
     <div className="container relative">
       <div className="max-w-3xl mb-16">
         <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">
-          /// 02 — Why JVV
+          /// 02 : Why JVV
         </div>
         <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
           Built to <span className="text-stroke">be used.</span>
