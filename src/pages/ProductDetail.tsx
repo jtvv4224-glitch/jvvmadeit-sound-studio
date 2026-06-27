@@ -77,6 +77,9 @@ const ProductDetail = () => {
               {(product.handle?.toLowerCase().includes("nine-vicious") || product.title?.toLowerCase().includes("nine vicious")) && (
                 <AudioPlayer src={previewTaggedAsset.url} label="PREVIEW - TAGGED" />
               )}
+              {(product.handle?.toLowerCase().includes("lelo") || product.handle?.toLowerCase().includes("crystal") || product.title?.toLowerCase().includes("lelo") || product.title?.toLowerCase().includes("crystal")) && (
+                <AudioPlayer src={leloCrystalAsset.url} label="PREVIEW - TAGGED" />
+              )}
               <Button onClick={handleAdd} disabled={isLoading || !variant} size="lg" className="rounded-none h-14 px-8 bg-foreground text-background hover:bg-bone font-bold uppercase tracking-wider">
                 {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <><Plus className="w-5 h-5 mr-2" />Add to Cart</>}
               </Button>
