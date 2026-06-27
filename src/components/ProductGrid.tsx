@@ -11,7 +11,12 @@ export const ProductGrid = () => {
     (async () => {
       try {
         const data = await storefrontApiRequest(STOREFRONT_QUERY, { first: 20, query: "-product_type:Beat -tag:beat -tag:beats" });
-        setProducts(data?.data?.products?.edges || []);
+        const all = data?.data?.products?.edges || [];
+        const filtered = all.filter((p: ShopifyProduct) => {
+          const t = p.node.title.toUpperCase();
+          return !t.includes("NINE VICIOUS") && !t.includes("LELO") && !t.includes("CRYSTAL");
+        });
+        setProducts(filtered);
       } catch (e) { console.error(e); }
       finally { setLoading(false); }
     })();

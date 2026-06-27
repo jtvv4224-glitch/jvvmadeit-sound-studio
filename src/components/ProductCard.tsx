@@ -53,7 +53,7 @@ export const ProductCard = ({ product, index = 0 }: { product: ShopifyProduct; i
             /{num}
           </div>
           <div className="absolute top-0 right-0 px-3 py-1.5 border-l border-b border-border bg-background/70 backdrop-blur text-[10px] font-mono uppercase tracking-[0.2em]">
-            {product.node.title.toUpperCase().includes("COSMOS") ? "DRUM KIT" : product.node.title.toUpperCase().includes("NINE VICIOUS") ? "BEAT" : "ACCENT KIT"}
+            {product.node.title.toUpperCase().includes("COSMOS") ? "DRUM KIT" : (product.node.title.toUpperCase().includes("NINE VICIOUS") || product.node.title.toUpperCase().includes("LELO") || product.node.title.toUpperCase().includes("CRYSTAL")) ? "BEAT" : "ACCENT KIT"}
           </div>
         </div>
 

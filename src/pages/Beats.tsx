@@ -35,11 +35,21 @@ const Beats = () => {
   useEffect(() => {
     (async () => {
       try {
-        const data = await storefrontApiRequest(STOREFRONT_QUERY, {
-          first: 50,
-          query: "product_type:Beat OR tag:beat OR tag:beats",
-        });
-        setProducts(data?.data?.products?.edges || []);
+        const [tagged, byTitle] = await Promise.all([
+          storefrontApiRequest(STOREFRONT_QUERY, {
+            first: 50,
+            query: "product_type:Beat OR tag:beat OR tag:beats",
+          }),
+          storefrontApiRequest(STOREFRONT_QUERY, {
+            first: 10,
+            query: "title:*LELO* OR title:*CRYSTAL* OR title:*NINE VICIOUS*",
+          }),
+        ]);
+        const a = tagged?.data?.products?.edges || [];
+        const b = byTitle?.data?.products?.edges || [];
+        const map = new Map<string, ShopifyProduct>();
+        [...a, ...b].forEach((p) => map.set(p.node.id, p));
+        setProducts(Array.from(map.values()));
       } catch (e) {
         console.error(e);
       } finally {
