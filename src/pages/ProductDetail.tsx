@@ -10,6 +10,7 @@ import { useCartStore } from "@/stores/cartStore";
 import { toast } from "sonner";
 import neonAsset from "@/assets/neon.mp3.asset.json";
 import previewTaggedAsset from "@/assets/preview-tagged.mp3.asset.json";
+import leloCrystalAsset from "@/assets/lelo-crystal.mp3.asset.json";
 
 const ProductDetail = () => {
   const { handle } = useParams();
