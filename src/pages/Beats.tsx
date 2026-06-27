@@ -41,8 +41,8 @@ const Beats = () => {
             query: "product_type:Beat OR tag:beat OR tag:beats",
           }),
           storefrontApiRequest(STOREFRONT_QUERY, {
-            first: 10,
-            query: "title:*LELO* OR title:*CRYSTAL* OR title:*NINE VICIOUS*",
+            first: 50,
+            query: "title:LELO* OR title:CRYSTAL* OR title:NINE*",
           }),
         ]);
         const a = tagged?.data?.products?.edges || [];
