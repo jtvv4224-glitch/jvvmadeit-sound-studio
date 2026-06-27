@@ -30,15 +30,6 @@ const Index = () => {
 
       <ProductGrid />
 
-      {/* Banner 2 : between product grid and features */}
-      <section className="relative border-t border-b border-border flex justify-center py-4">
-        <img
-          src={bannerTypeBeat}
-          alt="Don't sound like a type beat producer"
-          loading="lazy"
-          className="max-w-[40%] h-auto"
-        />
-      </section>
 
       <Features />
       <Footer />
