@@ -21,7 +21,7 @@ const features = [
   },
   {
     icon: Download,
-    title: "Small kit. Big results.",
+    title: "Small kit, big results",
     desc: "You don't need 800GB. You need the right 200 sounds. Every kit is tight on purpose, so you actually use it instead of scrolling forever.",
     n: "04",
   },
