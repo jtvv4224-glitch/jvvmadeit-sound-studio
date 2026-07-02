@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { CartDrawer } from "./CartDrawer";
+import { CartButton } from "./CartButton";
 
 export const Navbar = () => (
   <header className="fixed top-0 inset-x-0 z-50 border-b border-border bg-background/80 backdrop-blur-md">
