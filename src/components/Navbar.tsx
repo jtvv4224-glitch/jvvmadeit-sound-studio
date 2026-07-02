@@ -14,7 +14,7 @@ export const Navbar = () => (
         <Link to="/#kits" className="hover:text-foreground transition-colors">Kits</Link>
         <Link to="/beats" className="hover:text-foreground transition-colors">Beats</Link>
       </nav>
-      <CartDrawer />
+      <CartButton />
     </div>
   </header>
 );
