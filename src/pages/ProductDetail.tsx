@@ -11,6 +11,7 @@ import { toast } from "sonner";
 import neonAsset from "@/assets/neon.mp3.asset.json";
 import previewTaggedAsset from "@/assets/preview-tagged.mp3.asset.json";
 import leloCrystalAsset from "@/assets/lelo-crystal.mp3.asset.json";
+import topFloorAsset from "@/assets/top-floor.mp3.asset.json";
 
 const ProductDetail = () => {
   const { handle } = useParams();
@@ -79,6 +80,9 @@ const ProductDetail = () => {
               )}
               {(product.handle?.toLowerCase().includes("lelo") || product.handle?.toLowerCase().includes("crystal") || product.title?.toLowerCase().includes("lelo") || product.title?.toLowerCase().includes("crystal")) && (
                 <AudioPlayer src={leloCrystalAsset.url} label="PREVIEW - TAGGED" />
+              )}
+              {(product.handle?.toLowerCase().includes("top-floor") || product.title?.toLowerCase().includes("top floor")) && (
+                <AudioPlayer src={topFloorAsset.url} label="TOP FLOOR - 146 BPM / C MIN - TAGGED" />
               )}
               <Button onClick={handleAdd} disabled={isLoading || !variant} size="lg" className="rounded-none h-14 px-8 bg-foreground text-background hover:bg-bone font-bold uppercase tracking-wider">
                 {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <><Plus className="w-5 h-5 mr-2" />Add to Cart</>}
