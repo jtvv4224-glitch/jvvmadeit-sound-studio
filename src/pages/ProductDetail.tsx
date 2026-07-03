@@ -11,6 +11,7 @@ import { toast } from "sonner";
 import neonAsset from "@/assets/neon.mp3.asset.json";
 import previewTaggedAsset from "@/assets/preview-tagged.mp3.asset.json";
 import leloCrystalAsset from "@/assets/lelo-crystal.mp3.asset.json";
+import topFloorAsset from "@/assets/top-floor.mp3.asset.json";
 
 const ProductDetail = () => {
   const { handle } = useParams();
