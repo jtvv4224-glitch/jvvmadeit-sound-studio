@@ -15,16 +15,16 @@ const socials = [
 export const Footer = () => (
   <footer id="contact" className="relative border-t border-border py-16 mt-0 grain">
     <div className="container grid md:grid-cols-3 gap-12">
-      <div>
+      <div data-reveal="up">
         <div className="flex items-center gap-2 mb-4">
           <div className="w-9 h-9 bg-foreground text-background flex items-center justify-center font-black">J</div>
           <span className="font-display font-black text-lg uppercase tracking-wider">JVVMADEIT</span>
         </div>
         <p className="text-sm text-muted-foreground max-w-xs">
-          Trap producer from Milwaukee, WI. Every kit sourced and built from scratch. Mixed at 32-bit.
+          Trap producer from Milwaukee, WI. Every kit is sourced and built from scratch, then mixed at 32-bit.
         </p>
       </div>
-      <div>
+      <div data-reveal="up" style={{ "--rd": "100ms" } as React.CSSProperties}>
         <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">/// Catalog</div>
         <ul className="space-y-2 text-sm uppercase font-medium">
           <li>
@@ -44,7 +44,7 @@ export const Footer = () => (
           </li>
         </ul>
       </div>
-      <div>
+      <div data-reveal="up" style={{ "--rd": "200ms" } as React.CSSProperties}>
         <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">/// Connect</div>
         <div className="flex gap-2">
           {socials.map(({ icon: Icon, href }, i) => (
@@ -61,7 +61,7 @@ export const Footer = () => (
         </div>
       </div>
     </div>
-    <div className="container mt-12 pt-6 border-t border-border flex flex-col md:flex-row justify-between gap-4 text-[10px] font-mono text-muted-foreground uppercase tracking-[0.25em]">
+    <div className="container mt-12 pt-6 border-t border-border flex flex-col md:flex-row justify-between gap-4 text-[10px] font-mono text-muted-foreground uppercase tracking-[0.25em]" data-reveal="fade">
       <div>© 2026 JVVMADEIT /// All Rights Reserved</div>
       <div>Sounds nobody else has, 100% royalty-free.</div>
     </div>
