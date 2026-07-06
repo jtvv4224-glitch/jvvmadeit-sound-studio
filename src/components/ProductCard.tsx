@@ -31,10 +31,11 @@ export const ProductCard = ({ product, index = 0 }: { product: ShopifyProduct; i
   return (
     <Link
       to={`/product/${product.node.handle}`}
-      className="group relative block animate-fade-up"
-      style={{ animationDelay: `${index * 60}ms`, opacity: 0 }}
+      className="group relative block"
+      data-reveal="up"
+      style={{ "--rd": `${(index % 4) * 90}ms` } as React.CSSProperties}
     >
-      <div className="relative border border-border bg-card transition-all duration-300 group-hover:border-foreground">
+      <div className="relative border border-border bg-card transition-all duration-300 group-hover:border-foreground group-hover:-translate-y-1">
         <div className="relative aspect-square bg-secondary overflow-hidden grain">
           {img ? (
             <img
@@ -62,7 +63,7 @@ export const ProductCard = ({ product, index = 0 }: { product: ShopifyProduct; i
             {product.node.title}
           </h3>
           <p className="text-sm text-muted-foreground line-clamp-2 min-h-[2.5rem]">
-            {product.node.description || "Hard-hitting sounds built from scratch. Not on Splice. Not recycled."}
+            {product.node.description || "Hard-hitting sounds built from scratch by JVVMADEIT. You won't find these on Splice."}
           </p>
           <div className="flex items-center justify-between pt-2 border-t border-border">
             <div>
