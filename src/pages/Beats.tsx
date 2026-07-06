@@ -11,7 +11,7 @@ const licensePoints = [
     icon: ShieldCheck,
     n: "01",
     title: "Clean license, every time",
-    desc: "Every beat comes with a clear agreement. No buried samples, no Content ID claims waiting to hit after you upload.",
+    desc: "Every beat comes with a clear agreement, so you never get blindsided by a buried sample or a Content ID claim after you upload.",
   },
   {
     icon: Music2,
@@ -23,7 +23,7 @@ const licensePoints = [
     icon: Layers,
     n: "03",
     title: "Made, not mass-produced",
-    desc: "Every production here went through real decisions: sound selection, arrangement, feel. Nothing is filler.",
+    desc: "Every production here went through real decisions on sound selection, arrangement, and feel. If a beat felt like filler, it never made the page.",
   },
 ];
 
@@ -66,7 +66,7 @@ const Beats = () => {
       <section className="relative pt-32 pb-16 md:pt-40 md:pb-20 grain">
         <div className="container">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-border">
-            <div>
+            <div data-reveal="left">
               <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">
                 /// 02 : The Beats
               </div>
@@ -74,7 +74,7 @@ const Beats = () => {
                 Find Your <span className="text-stroke">Sound.</span>
               </h1>
             </div>
-            <p className="text-muted-foreground max-w-md text-sm md:text-base leading-relaxed">
+            <p className="text-muted-foreground max-w-md text-sm md:text-base leading-relaxed" data-reveal="right" style={{ "--rd": "120ms" } as React.CSSProperties}>
               Productions from JVVMADEIT, mixed with your vocal in mind, and licensed clean so your release stays yours.
             </p>
           </div>
@@ -89,6 +89,8 @@ const Beats = () => {
               <div
                 key={i}
                 className="group p-8 border-b border-r border-border bg-card hover:bg-foreground hover:text-background transition-colors"
+                data-reveal="up"
+                style={{ "--rd": `${i * 90}ms` } as React.CSSProperties}
               >
                 <div className="flex items-start justify-between mb-8">
                   <pt.icon className="w-5 h-5" strokeWidth={1.5} />
@@ -106,7 +108,7 @@ const Beats = () => {
       <section className="relative py-20 md:py-28 grain">
         <div className="container">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
-            <div>
+            <div data-reveal="left">
               <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-2">
                 /// Available Now
               </div>
@@ -114,8 +116,8 @@ const Beats = () => {
                 The Catalog
               </h2>
             </div>
-            <p className="text-muted-foreground text-sm max-w-xs">
-              Buy outright or lease. Either way, yours the second you check out.
+            <p className="text-muted-foreground text-sm max-w-xs" data-reveal="right" style={{ "--rd": "120ms" } as React.CSSProperties}>
+              Buy outright or lease. Either way, it's yours the second you check out.
             </p>
           </div>
 
@@ -124,7 +126,7 @@ const Beats = () => {
               <Loader2 className="w-6 h-6 animate-spin" />
             </div>
           ) : products.length === 0 ? (
-            <div className="border border-dashed border-border p-16 text-center">
+            <div className="border border-dashed border-border p-16 text-center" data-reveal="fade">
               <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">
                 /// No Beats Yet
               </div>
@@ -146,12 +148,12 @@ const Beats = () => {
       {/* Bottom reassurance strip */}
       <section className="relative border-t border-border py-12 grain">
         <div className="container">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-6" data-reveal="up">
             <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
-              /// Every beat. Clean license. No surprises after upload.
+              /// Every beat ships with a clean license
             </p>
             <p className="text-muted-foreground text-xs max-w-sm text-right leading-relaxed">
-              Every purchase comes with a clear licensing agreement. No fine print that puts the risk on you.
+              Each purchase comes with a licensing agreement written in plain language, so none of the risk lands on you.
             </p>
           </div>
         </div>
