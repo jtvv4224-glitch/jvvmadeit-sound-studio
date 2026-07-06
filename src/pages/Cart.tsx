@@ -20,7 +20,7 @@ const CartPage = () => {
   return (
     <div className="min-h-screen bg-background pt-24 pb-16">
       <div className="container">
-        <div className="border-b border-border pb-6 mb-8">
+        <div className="border-b border-border pb-6 mb-8" data-reveal="up">
           <h1 className="font-display text-5xl uppercase tracking-tight">Your Cart</h1>
           <p className="font-mono text-xs uppercase tracking-[0.25em] text-muted-foreground mt-2">
             {totalItems === 0 ? "/// EMPTY : 00 items" : `/// ${String(totalItems).padStart(2, "0")} items`}
@@ -28,7 +28,7 @@ const CartPage = () => {
         </div>
 
         {items.length === 0 ? (
-          <div className="flex flex-col items-center justify-center py-24">
+          <div className="flex flex-col items-center justify-center py-24" data-reveal="fade">
             <ShoppingCart className="h-16 w-16 text-muted-foreground mb-6" strokeWidth={1.5} />
             <p className="text-muted-foreground uppercase font-mono text-sm tracking-widest mb-6">
               Nothing added yet
@@ -44,8 +44,13 @@ const CartPage = () => {
         ) : (
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             <div className="lg:col-span-2 space-y-3">
-              {items.map((item) => (
-                <div key={item.variantId} className="flex gap-4 p-4 border border-border bg-card">
+              {items.map((item, i) => (
+                <div
+                  key={item.variantId}
+                  className="flex gap-4 p-4 border border-border bg-card"
+                  data-reveal="up"
+                  style={{ "--rd": `${Math.min(i, 6) * 70}ms` } as React.CSSProperties}
+                >
                   <div className="w-20 h-20 overflow-hidden flex-shrink-0 bg-secondary">
                     {item.product.node.images?.edges?.[0]?.node && (
                       <img
@@ -97,7 +102,7 @@ const CartPage = () => {
               ))}
             </div>
 
-            <div className="lg:col-span-1">
+            <div className="lg:col-span-1" data-reveal="right" style={{ "--rd": "150ms" } as React.CSSProperties}>
               <div className="border border-border bg-card p-6 sticky top-28">
                 <h2 className="font-display text-2xl uppercase tracking-tight mb-6">Order Summary</h2>
                 <div className="flex justify-between items-center mb-6">
