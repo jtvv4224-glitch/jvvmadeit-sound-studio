@@ -26,14 +26,14 @@ export const ProductGrid = () => {
     <section id="kits" className="relative py-24 md:py-32 grain">
       <div className="container">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 pb-6 border-b border-border">
-          <div>
+          <div data-reveal="left">
             <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">/// 01 : The Kits</div>
             <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
               Your <span className="text-stroke">Edge.</span>
             </h2>
           </div>
-          <p className="text-muted-foreground max-w-md text-sm md:text-base">
-            Small, focused, and built to actually get used. Every sound sourced, layered, and processed by JVVMADEIT. Not pulled off Splice.
+          <p className="text-muted-foreground max-w-md text-sm md:text-base" data-reveal="right" style={{ "--rd": "120ms" } as React.CSSProperties}>
+            Small kits built to actually get used. Every sound was sourced, layered, and processed by JVVMADEIT, and none of it is sitting on Splice.
           </p>
         </div>
 
@@ -42,7 +42,7 @@ export const ProductGrid = () => {
             <Loader2 className="w-6 h-6 animate-spin" />
           </div>
         ) : products.length === 0 ? (
-          <div className="border border-dashed border-border p-16 text-center">
+          <div className="border border-dashed border-border p-16 text-center" data-reveal="fade">
             <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">/// No Products</div>
             <h3 className="font-display text-3xl mb-3 uppercase">Nothing here yet</h3>
             <p className="text-muted-foreground max-w-md mx-auto">
