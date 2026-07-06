@@ -25,6 +25,7 @@ const Index = () => {
           alt="For producers who refuse to sound average"
           loading="lazy"
           className="max-w-[40%] h-auto"
+          data-reveal="up"
         />
       </section>
 
