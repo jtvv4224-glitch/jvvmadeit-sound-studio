@@ -1,4 +1,4 @@
-const items = ["NOT ON SPLICE", "PLACEMENT READY", "0% RECYCLED", "BUILT DIFFERENT", "HARD-HITTING DRUMS", "MADE IN MILWAUKEE", "INDUSTRY QUALITY", "COOK UP SOMETHING UNIQUE"];
+const items = ["NOT ON SPLICE", "PLACEMENT READY", "0% RECYCLED", "BUILT DIFFERENT", "HARD-HITTING DRUMS", "INDUSTRY QUALITY", "COOK UP SOMETHING UNIQUE"];
 
 export const Marquee = () => (
   <div className="relative py-6 border-y border-border overflow-hidden bg-foreground text-background">
