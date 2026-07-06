@@ -1,9 +1,7 @@
 /**
- * TrustBar : VOC-informed objection crusher.
- * Addresses the three biggest purchase blockers identified in research:
- * 1. "90% of kits are recycled" skepticism
- * 2. Kit fatigue / already own too many sounds
- * 3. Fear of sounding like everyone else / not getting placements
+ * TrustBar answers the three doubts producers raise most often before buying:
+ * recycled-kit skepticism, sample-library fatigue, and the fear of sounding
+ * like everyone else.
  */
 
 const objections = [
@@ -11,26 +9,26 @@ const objections = [
     n: "01",
     fear: "\"I've been burned by kits before.\"",
     answer:
-      "Every kit has audio demos so you hear the sounds in context before you buy, no guessing, no regret.",
+      "Every kit has audio demos, so you hear the sounds in context before you spend a dollar on them.",
   },
   {
     n: "02",
     fear: "\"I already have 800GB of sounds.\"",
     answer:
-      "More sounds won't fix the problem, a tight kit that actually fits your process will.",
+      "That's exactly why these kits stay small. A few hundred sounds you'll actually reach for do more for your sessions than another folder you open once.",
   },
   {
     n: "03",
     fear: "\"Will this work for my sound?\"",
     answer:
-      "Listen before you buy. Every kit is demoed so you know exactly what you're getting, and whether it fits where you're going.",
+      "The demos are played with the exact sounds in the kit. Press play and you'll know within thirty seconds whether it fits what you make.",
   },
 ];
 
 export const TrustBar = () => (
   <section className="relative py-24 md:py-32 border-t border-border grain">
     <div className="container">
-      <div className="max-w-3xl mb-16">
+      <div className="max-w-3xl mb-16" data-reveal="up">
         <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">
           /// 03 : Real Talk
         </div>
@@ -44,6 +42,8 @@ export const TrustBar = () => (
           <div
             key={i}
             className="group p-8 border-b border-r border-border bg-card hover:bg-foreground hover:text-background transition-colors"
+            data-reveal="up"
+            style={{ "--rd": `${i * 90}ms` } as React.CSSProperties}
           >
             <span className="font-mono text-[10px] uppercase tracking-[0.25em] opacity-50 block mb-6">
               /{o.n}
