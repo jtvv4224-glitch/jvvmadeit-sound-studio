@@ -60,12 +60,12 @@ const ProductDetail = () => {
           <div className="text-center py-32"><h1 className="text-3xl font-display uppercase">Product not found</h1></div>
         ) : (
           <div className="grid md:grid-cols-2 gap-12">
-            <div className="relative">
+            <div className="relative" data-reveal="left">
               <div className="border border-border overflow-hidden grain">
                 {img ? <img src={img.url} alt={img.altText || product.title} className="w-full h-auto invert-img" /> : <div className="aspect-square bg-secondary" />}
               </div>
             </div>
-            <div className="space-y-6">
+            <div className="space-y-6" data-reveal="right" style={{ "--rd": "120ms" } as React.CSSProperties}>
               <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">/// JVVMADEIT</div>
               <h1 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">{product.title}</h1>
               <div className="text-4xl font-display font-black">
