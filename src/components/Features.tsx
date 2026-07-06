@@ -4,25 +4,25 @@ const features = [
   {
     icon: Fingerprint,
     title: "Sounds with identity",
-    desc: "Every sample is sourced and processed by JVVMADEIT. Sounds that make your record stand out, not disappear into the feed.",
+    desc: "Every sample is sourced and processed by JVVMADEIT, so your drums never sound like a preset a thousand other producers already flipped.",
     n: "01",
   },
   {
     icon: Zap,
     title: "Mixed & ready to cook",
-    desc: "Drop straight into your FLP or DAW of choice. Levels are set, tones are dialed. Start writing immediately.",
+    desc: "Drop straight into your FLP or whatever DAW you run. Levels are set and tones are dialed, so you can start writing right away.",
     n: "02",
   },
   {
     icon: Layers,
     title: "Built from scratch",
-    desc: "No free pack sourcing, no renamed files. Every sound went through a real process before it made the cut.",
+    desc: "None of these sounds started life in a free pack with a new filename. Each one went through a real process before it made the cut.",
     n: "03",
   },
   {
     icon: Download,
     title: "Small kit, big results",
-    desc: "You don't need 800GB. You need the right 200 sounds. Every kit is tight on purpose, so you actually use it instead of scrolling forever.",
+    desc: "800GB of samples never finished anyone's track. Kits stay small on purpose, so you spend the session cooking instead of scrolling.",
     n: "04",
   },
 ];
@@ -31,7 +31,7 @@ export const Features = () => (
   <section id="about" className="relative py-24 md:py-32 grain border-t border-border">
     <div className="absolute inset-0 grid-bg opacity-30" />
     <div className="container relative">
-      <div className="max-w-3xl mb-16">
+      <div className="max-w-3xl mb-16" data-reveal="up">
         <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">
           /// 02 : Why JVV
         </div>
@@ -47,6 +47,8 @@ export const Features = () => (
           <div
             key={i}
             className="group relative p-8 border-b border-r border-border bg-card hover:bg-foreground hover:text-background transition-colors"
+            data-reveal="up"
+            style={{ "--rd": `${i * 90}ms` } as React.CSSProperties}
           >
             <div className="flex items-start justify-between mb-8">
               <f.icon className="w-6 h-6" strokeWidth={1.5} />
