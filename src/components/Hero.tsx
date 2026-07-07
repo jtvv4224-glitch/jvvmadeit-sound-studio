@@ -68,7 +68,7 @@ export const Hero = () => {
         {/* LEFT : Brand */}
         <div className="space-y-8 animate-fade-up">
           <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
-            /// Every sound made in-house
+            /// EVERY SOUND MADE FROM SCRATCH
           </div>
 
           <h1 className="text-6xl md:text-8xl lg:text-[9rem] font-black leading-[0.85] tracking-tighter uppercase whitespace-pre-line">
