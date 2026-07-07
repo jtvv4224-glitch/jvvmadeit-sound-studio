@@ -29,7 +29,7 @@ export const ProductGrid = () => {
           <div data-reveal="left">
             <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">/// 01 : The Kits</div>
             <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
-              Your <span className="text-stroke">Edge.</span>
+              Your <span className="text-stroke">EDGE</span>
             </h2>
           </div>
           <p className="text-muted-foreground max-w-md text-sm md:text-base" data-reveal="right" style={{ "--rd": "120ms" } as React.CSSProperties}>
