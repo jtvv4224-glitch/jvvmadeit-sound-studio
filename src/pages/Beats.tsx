@@ -165,3 +165,4 @@ const Beats = () => {
 };
 
 export default Beats;
+ 
