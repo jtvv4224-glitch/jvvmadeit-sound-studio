@@ -118,3 +118,78 @@
   .intro-bar { animation: intro-bar 1.6s cubic-bezier(0.83, 0, 0.17, 1) 0.1s both; }
   .intro-fade-in { animation: intro-fade-in 0.6s ease-out 0.4s both; }
 }
+
+/* ------------------------------------------------------------------ */
+/* Scroll reveals, route fade, and smooth-scroll helpers.             */
+/* Kept outside the Tailwind layers so the attribute selectors are    */
+/* never purged. Everything motion-related respects reduced motion.   */
+/* ------------------------------------------------------------------ */
+
+section[id] {
+  scroll-margin-top: 6rem; /* keep anchored sections clear of the fixed navbar */
+}
+
+.nav-underline {
+  position: relative;
+}
+.nav-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  height: 1px;
+  width: 100%;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.nav-underline:hover::after,
+.nav-underline:focus-visible::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Elements opt in with data-reveal="up|left|right|fade".
+     ScrollReveal.tsx adds .is-revealed when they enter the viewport.
+     Optional stagger per element via the --rd custom property. */
+  [data-reveal] {
+    opacity: 0;
+  }
+  [data-reveal].is-revealed {
+    animation: reveal-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: var(--rd, 0ms);
+  }
+  [data-reveal="left"].is-revealed { animation-name: reveal-left; }
+  [data-reveal="right"].is-revealed { animation-name: reveal-right; }
+  [data-reveal="fade"].is-revealed { animation-name: reveal-fade; }
+
+  .route-fade {
+    animation: route-fade 0.45s ease-out both;
+  }
+}
+
+@keyframes reveal-up {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes reveal-left {
+  from { opacity: 0; transform: translateX(-36px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes reveal-right {
+  from { opacity: 0; transform: translateX(36px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes reveal-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes route-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
