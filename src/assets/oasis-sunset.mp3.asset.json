@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "asset_id": "aa395767-fae0-4681-b716-0cdff2add8e7",
+  "asset_id": "96650af8-b660-456c-89aa-266a8675b5fa",
   "project_id": "06090bca-2ec0-4a1a-afc3-958d41e2498c",
-  "url": "/__l5e/assets-v1/aa395767-fae0-4681-b716-0cdff2add8e7/sunset.mp3",
-  "r2_key": "a/v1/06090bca-2ec0-4a1a-afc3-958d41e2498c/aa395767-fae0-4681-b716-0cdff2add8e7/sunset.mp3",
-  "original_filename": "sunset.mp3",
-  "size": 3984746,
+  "url": "/__l5e/assets-v1/96650af8-b660-456c-89aa-266a8675b5fa/oasis-sunset.mp3",
+  "r2_key": "a/v1/06090bca-2ec0-4a1a-afc3-958d41e2498c/96650af8-b660-456c-89aa-266a8675b5fa/oasis-sunset.mp3",
+  "original_filename": "oasis-sunset.mp3",
+  "size": 2882081,
   "content_type": "audio/mpeg",
-  "created_at": "2026-07-03T20:22:30Z"
+  "created_at": "2026-07-11T02:35:58Z"
 }
