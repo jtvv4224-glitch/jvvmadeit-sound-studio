@@ -13,6 +13,7 @@ import previewTaggedAsset from "@/assets/preview-tagged.mp3.asset.json";
 import leloCrystalAsset from "@/assets/lelo-crystal.mp3.asset.json";
 import topFloorAsset from "@/assets/top-floor.mp3.asset.json";
 import oasisAsset from "@/assets/oasis-sunset.mp3.asset.json";
+import kenCarsonLabAsset from "@/assets/ken-carson-lab.mp3.asset.json";
 
 const ProductDetail = () => {
   const { handle } = useParams();
