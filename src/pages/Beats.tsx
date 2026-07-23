@@ -71,7 +71,7 @@ const Beats = () => {
                 /// 02 : The Beats
               </div>
               <h1 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
-                Find Your <span className="text-stroke">Sound.</span>
+                Be<span className="text-stroke">ats</span>
               </h1>
             </div>
             <p className="text-muted-foreground max-w-md text-sm md:text-base leading-relaxed" data-reveal="right" style={{ "--rd": "120ms" } as React.CSSProperties}>

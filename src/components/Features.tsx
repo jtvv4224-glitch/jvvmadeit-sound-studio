@@ -36,7 +36,7 @@ export const Features = () => (
           /// 02 : Why JVVMADEIT
         </div>
         <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
-          Built to <span className="text-stroke">be used.</span>
+          Built for <span className="text-stroke">quality.</span>
         </h2>
       <p className="mt-6 text-muted-foreground text-lg max-w-xl leading-relaxed">
         Every kit here is tight, processed, and ready to drop into a session. Sounds that fit the record you're actually making.
