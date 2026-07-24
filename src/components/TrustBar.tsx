@@ -27,7 +27,7 @@ const objections = [
     n: "04",
     fear: "\"What happens when my track gets placed?\"",
     answer:
-      "Every kit is 100% royalty-free. Use the sounds in commercial releases and keep everything you earn — no clearance emails, no splits, no surprises.",
+      "Every kit is 100% royalty-free. Use the sounds in commercial releases and keep everything you earn.",
   },
 ];
 
