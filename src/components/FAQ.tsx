@@ -14,11 +14,11 @@ import {
 const faqs = [
   {
     q: "Are these sounds really royalty-free?",
-    a: "Yes — 100%. Use them in commercial releases, sell the beats, take placements. You keep everything you earn. No clearance, no splits, no credit required.",
+    a: "Yes, 100%. Use them in commercial releases, sell the beats, take placements. You keep everything you earn. No clearance, no splits, no credit required.",
   },
   {
     q: "What exactly do I get when I buy?",
-    a: "An instant download of 32-bit WAV files, organized and labeled, ready to drag into any DAW — FL Studio, Ableton, Logic, whatever you run. No installs, no unlock codes.",
+    a: "An instant download of 32-bit WAV files, organized and labeled, ready to drag into any DAW: FL Studio, Ableton, Logic Pro, etc.",
   },
   {
     q: "How is this different from Splice or free packs?",
@@ -26,15 +26,15 @@ const faqs = [
   },
   {
     q: "Can I hear the sounds before I buy?",
-    a: "Every kit page has a full demo made with the exact sounds in the kit. Press play — you'll know in thirty seconds whether it fits what you make.",
+    a: "Every kit page has a full demo made with the exact sounds in the kit. Press play and you'll know in thirty seconds whether it fits what you make.",
   },
   {
     q: "Why are the kits so small?",
-    a: "On purpose. 800GB of samples never finished anyone's track. A few hundred sounds you actually reach for beat another folder you open once. Less scrolling, more cooking.",
+    a: "On purpose. 800GB of samples never finished anyone's track. 10-50 sounds you actually reach for beat another folder you open once.",
   },
   {
     q: "Will this work for my genre?",
-    a: "If the demo sounds like something you'd cook over, yes. The demos aren't sweetened with outside sounds — what you hear is what you get.",
+    a: "Although these are primarily for trap producers, anybody who makes music can use these unique sounds for their tracks.",
   },
 ];
 
@@ -43,7 +43,7 @@ const guarantees = [
   {
     icon: Headphones,
     title: "Hear it first",
-    desc: "Full demos on every kit. Never buy blind.",
+    desc: "Full demos on every kit, never buy blind.",
   },
   {
     icon: Download,
@@ -53,7 +53,7 @@ const guarantees = [
   {
     icon: ShieldCheck,
     title: "Royalty-free forever",
-    desc: "License never expires. Keep what you earn.",
+    desc: "License never expires, keep what you earn.",
   },
 ];
 
