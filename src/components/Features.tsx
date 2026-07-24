@@ -33,7 +33,7 @@ export const Features = () => (
     <div className="container relative">
       <div className="max-w-3xl mb-16" data-reveal="up">
         <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">
-          /// 04 : Why JVVMADEIT
+          /// 02 : Why JVVMADEIT
         </div>
         <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
           Built for <span className="text-stroke">quality.</span>
@@ -62,5 +62,3 @@ export const Features = () => (
     </div>
   </section>
 );
- 
- 
