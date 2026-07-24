@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ArrowLeft, Loader2, Plus } from "lucide-react";
+import { ArrowLeft, Loader2, Plus, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
@@ -68,6 +68,21 @@ const ProductDetail = () => {
                 {parseFloat(product.priceRange.minVariantPrice.amount).toFixed(2)}
               </div>
               <p className="text-muted-foreground leading-relaxed text-lg border-t border-border pt-6">{product.description || "Drum kit by JVVMADEIT."}</p>
+
+              {/* What you get — benefit bullets near the offer */}
+              <ul className="space-y-2 text-sm text-muted-foreground border-t border-border pt-6">
+                {[
+                  "32-bit WAV files, organized and labeled",
+                  "100% royalty-free — keep every placement dollar",
+                  "Instant download, works in any DAW",
+                  "Every sound built from scratch, sold only here",
+                ].map((b) => (
+                  <li key={b} className="flex items-start gap-2">
+                    <Check className="w-4 h-4 mt-0.5 shrink-0 text-foreground" strokeWidth={3} />
+                    <span>{b}</span>
+                  </li>
+                ))}
+              </ul>
               {(product.handle?.toLowerCase().includes("cosmos") || product.title?.toLowerCase().includes("cosmos")) && (
                 <AudioPlayer src="/audio/neon.mp3" label="NEON - MADE WITH THIS KIT" />
               )}
@@ -89,9 +104,15 @@ const ProductDetail = () => {
               {(product.handle?.toLowerCase().includes("quantum") || product.title?.toLowerCase().includes("quantum")) && (
                 <AudioPlayer src="/audio/JVV%20MADE%20IT%20-%20CHE%20MELODIC%20TYPE%20BEAT%20-%20QUANTUM.mp3" label="PREVIEW - TAGGED" />
               )}
-              <Button onClick={handleAdd} disabled={isLoading || !variant} size="lg" className="rounded-none h-14 px-8 bg-foreground text-background hover:bg-bone font-bold uppercase tracking-wider">
-                {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <><Plus className="w-5 h-5 mr-2" />Add to Cart</>}
-              </Button>
+              <div className="space-y-3">
+                <Button onClick={handleAdd} disabled={isLoading || !variant} size="lg" className="rounded-none h-14 px-8 bg-foreground text-background hover:bg-bone font-bold uppercase tracking-wider">
+                  {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <><Plus className="w-5 h-5 mr-2" />Add to Cart</>}
+                </Button>
+                {/* Risk-reversal microcopy directly under the CTA */}
+                <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">
+                  Instant download · 100% royalty-free · Demo made with this exact kit
+                </p>
+              </div>
             </div>
           </div>
         )}
