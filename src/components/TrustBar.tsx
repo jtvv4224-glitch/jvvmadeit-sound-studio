@@ -23,12 +23,6 @@ const objections = [
     answer:
       "The demos are played with the exact sounds in the kit. Press play and you'll know within thirty seconds whether it fits what you make.",
   },
-  {
-    n: "04",
-    fear: "\"What happens when my track gets placed?\"",
-    answer:
-      "Every kit is 100% royalty-free. Use the sounds in commercial releases and keep everything you earn.",
-  },
 ];
 
 export const TrustBar = () => (
@@ -36,14 +30,14 @@ export const TrustBar = () => (
     <div className="container">
       <div className="max-w-3xl mb-16" data-reveal="up">
         <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">
-          /// 02 : Real Talk
+          /// 03 : Real Talk
         </div>
         <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
           Yeah, we <span className="text-stroke">heard you.</span>
         </h2>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border-t border-l border-border">
+      <div className="grid grid-cols-1 md:grid-cols-3 border-t border-l border-border">
         {objections.map((o, i) => (
           <div
             key={i}
