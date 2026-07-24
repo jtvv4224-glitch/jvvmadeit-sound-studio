@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { Loader2, ArrowRight, Plus, Check } from "lucide-react";
+import { Loader2, ArrowRight, Plus } from "lucide-react";
 import orb1 from "@/assets/orb-1.png";
 import orb2 from "@/assets/orb-2.png";
 import heroFallback from "@/assets/hero-3d.jpg";
@@ -75,26 +75,10 @@ export const Hero = () => {
             SOUNDS{"\n"}NOBODY{"\n"}ELSE HAS
           </h1>
 
-          {/* Sub-headline: outcome + "without" (stage-4 sophistication formula) */}
           <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
-            Cook beats that stop artists mid-scroll — <span className="text-foreground font-semibold">without</span> digging
-            through Splice, recycled loops, or the presets every other producer already runs. Every sound built from
-            scratch by <span className="text-foreground font-semibold">JVVMADEIT</span> and mixed to 32-bit WAV.
+            Every kit built from scratch by <span className="text-foreground font-semibold">JVVMADEIT</span>, sampled,
+            layered, and mixed to 32-bit wav. If you've heard it on Splice or YouTube, it's not here.
           </p>
-
-          {/* Benefit-driven bullets, visible above the fold */}
-          <ul className="space-y-2 text-sm md:text-base text-muted-foreground">
-            {[
-              "Drag-and-drop ready — levels set, tones dialed, zero prep",
-              "100% royalty-free — keep every dollar from every placement",
-              "Hear full demos before you spend a dime",
-            ].map((b) => (
-              <li key={b} className="flex items-start gap-2">
-                <Check className="w-4 h-4 mt-1 shrink-0 text-foreground" strokeWidth={3} />
-                <span>{b}</span>
-              </li>
-            ))}
-          </ul>
 
           <div className="flex flex-wrap gap-3">
             <Button
