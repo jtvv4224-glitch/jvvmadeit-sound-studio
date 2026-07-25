@@ -47,7 +47,7 @@ export const Hero = () => {
   };
 
   return (
-    <section className="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden grain">
+    <section className="relative min-h-[80vh] md:min-h-screen flex items-center pt-20 pb-10 md:pt-24 md:pb-16 overflow-hidden grain">
       <div className="absolute inset-0 grid-bg opacity-60" />
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[800px] h-[800px] rounded-full bg-foreground/[0.03] blur-3xl" />
 
