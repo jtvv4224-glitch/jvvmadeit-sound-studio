@@ -58,17 +58,17 @@ export const ProductCard = ({ product, index = 0 }: { product: ShopifyProduct; i
           </div>
         </div>
 
-        <div className="p-5 space-y-3 border-t border-border">
-          <h3 className="font-display font-bold text-xl leading-tight uppercase">
+        <div className="p-3 md:p-5 space-y-2 md:space-y-3 border-t border-border">
+          <h3 className="font-display font-bold text-base md:text-xl leading-tight uppercase">
             {product.node.title}
           </h3>
-          <p className="text-sm text-muted-foreground line-clamp-2 min-h-[2.5rem]">
+          <p className="hidden md:block text-sm text-muted-foreground line-clamp-2 min-h-[2.5rem]">
             {product.node.description || "Hard-hitting sounds built from scratch by JVVMADEIT. You won't find these on Splice."}
           </p>
           <div className="flex items-center justify-between pt-2 border-t border-border">
             <div>
               <div className="font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">Price</div>
-              <div className="font-display font-black text-2xl">
+              <div className="font-display font-black text-lg md:text-2xl">
                 {price.currencyCode === "USD" ? "$" : ""}{parseFloat(price.amount).toFixed(2)}
               </div>
             </div>
@@ -76,9 +76,9 @@ export const ProductCard = ({ product, index = 0 }: { product: ShopifyProduct; i
               onClick={handleAdd}
               disabled={isLoading || !variant}
               size="icon"
-              className="h-12 w-12 rounded-none bg-foreground text-background hover:bg-bone"
+              className="h-9 w-9 md:h-12 md:w-12 rounded-none bg-foreground text-background hover:bg-bone"
             >
-              {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <Plus className="w-5 h-5" />}
+              {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <Plus className="w-4 h-4 md:w-5 md:h-5" />}
             </Button>
           </div>
         </div>

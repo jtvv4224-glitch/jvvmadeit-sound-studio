@@ -23,12 +23,12 @@ export const ProductGrid = () => {
   }, []);
 
   return (
-    <section id="kits" className="relative py-24 md:py-32 grain">
+    <section id="kits" className="relative py-12 md:py-32 grain">
       <div className="container">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 pb-6 border-b border-border">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 md:mb-16 pb-6 border-b border-border">
           <div data-reveal="left">
             <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">/// 01 : The Kits</div>
-            <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
+            <h2 className="text-4xl md:text-7xl font-black tracking-tighter uppercase">
               SOUND <span className="text-stroke">KITS</span>
             </h2>
           </div>
@@ -50,7 +50,7 @@ export const ProductGrid = () => {
             </p>
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 md:gap-5">
             {products.map((p, i) => <ProductCard key={p.node.id} product={p} index={i} />)}
           </div>
         )}
