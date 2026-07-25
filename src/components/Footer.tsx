@@ -38,8 +38,8 @@ export const Footer = () => (
             </a>
           </li>
           <li>
-            <a href="#kits" className="hover:text-foreground text-muted-foreground transition-colors">
-              Melody Loops
+            <a href="/beats" className="hover:text-foreground text-muted-foreground transition-colors">
+              Beats
             </a>
           </li>
         </ul>
