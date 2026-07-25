@@ -19,7 +19,7 @@ const Index = () => {
       <Marquee />
 
       {/* Banner 1 : between marquee and product grid */}
-      <section className="relative border-t border-b border-border flex justify-center py-4">
+      <section className="relative border-t border-b border-border hidden md:flex justify-center py-4">
         <img
           src={bannerRefuse}
           alt="For producers who refuse to sound average"
