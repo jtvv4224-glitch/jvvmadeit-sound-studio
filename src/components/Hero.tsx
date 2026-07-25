@@ -64,18 +64,18 @@ export const Hero = () => {
         className="absolute bottom-20 left-[4%] w-28 md:w-40 animate-float-slow opacity-60 mix-blend-screen pointer-events-none"
       />
 
-      <div className="container relative z-10 grid md:grid-cols-2 gap-12 items-center">
+      <div className="container relative z-10 grid md:grid-cols-2 gap-8 md:gap-12 items-center">
         {/* LEFT : Brand */}
-        <div className="space-y-8 animate-fade-up">
+        <div className="space-y-5 md:space-y-8 animate-fade-up">
           <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
             /// EVERY SOUND MADE FROM SCRATCH
           </div>
 
-          <h1 className="text-6xl md:text-8xl lg:text-[9rem] font-black leading-[0.85] tracking-tighter uppercase whitespace-pre-line">
+          <h1 className="text-5xl md:text-8xl lg:text-[9rem] font-black leading-[0.85] tracking-tighter uppercase whitespace-pre-line">
             SOUNDS{"\n"}NOBODY{"\n"}ELSE HAS
           </h1>
 
-          <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
+          <p className="text-base md:text-xl text-muted-foreground max-w-xl leading-relaxed">
             Every kit built from scratch by <span className="text-foreground font-semibold">JVVMADEIT</span>, sampled,
             layered, and mixed to 32-bit wav. If you've heard it on Splice or YouTube, it's not here.
           </p>
