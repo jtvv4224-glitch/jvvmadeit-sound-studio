@@ -63,14 +63,14 @@ const Beats = () => {
       <Navbar />
 
       {/* Page header */}
-      <section className="relative pt-32 pb-16 md:pt-40 md:pb-20 grain">
+      <section className="relative pt-24 pb-8 md:pt-40 md:pb-20 grain">
         <div className="container">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-border">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-6 md:pb-10 border-b border-border">
             <div data-reveal="left">
               <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">
                 /// 02 : The Beats
               </div>
-              <h1 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
+              <h1 className="text-4xl md:text-7xl font-black tracking-tighter uppercase">
                 <span className="text-stroke">Beats</span>
               </h1>
             </div>
@@ -81,38 +81,15 @@ const Beats = () => {
         </div>
       </section>
 
-      {/* Trust signals : licensing & vocal-friendliness */}
-      <section className="relative border-b border-border grain">
-        <div className="container">
-          <div className="grid grid-cols-1 md:grid-cols-3 border-t border-l border-border">
-            {licensePoints.map((pt, i) => (
-              <div
-                key={i}
-                className="group p-8 border-b border-r border-border bg-card hover:bg-foreground hover:text-background transition-colors"
-                data-reveal="up"
-                style={{ "--rd": `${i * 90}ms` } as React.CSSProperties}
-              >
-                <div className="flex items-start justify-between mb-8">
-                  <pt.icon className="w-5 h-5" strokeWidth={1.5} />
-                  <span className="font-mono text-[10px] uppercase tracking-[0.25em] opacity-50">/{pt.n}</span>
-                </div>
-                <h3 className="font-display font-black text-xl uppercase mb-3 leading-tight">{pt.title}</h3>
-                <p className="text-sm opacity-70 leading-relaxed">{pt.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Beat grid */}
-      <section className="relative py-20 md:py-28 grain">
+      <section className="relative py-10 md:py-28 grain">
         <div className="container">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6 md:mb-12">
             <div data-reveal="left">
               <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-2">
                 /// Available Now
               </div>
-              <h2 className="text-3xl md:text-4xl font-black tracking-tighter uppercase">
+              <h2 className="text-2xl md:text-4xl font-black tracking-tighter uppercase">
                 The Catalog
               </h2>
             </div>
@@ -136,7 +113,7 @@ const Beats = () => {
               </p>
             </div>
           ) : (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+            <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 md:gap-5">
               {products.map((p, i) => (
                 <ProductCard key={p.node.id} product={p} index={i} />
               ))}
@@ -145,14 +122,39 @@ const Beats = () => {
         </div>
       </section>
 
-      {/* Bottom reassurance strip */}
-      <section className="relative border-t border-border py-12 grain">
+      {/* Trust signals : licensing & vocal-friendliness — moved to bottom */}
+      <section className="relative border-t border-border grain">
         <div className="container">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-6" data-reveal="up">
+          <div className="pt-10 md:pt-16 pb-6 md:pb-10" data-reveal="up">
+            <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">
+              /// The Fine Print, In Plain Language
+            </div>
+            <h2 className="text-2xl md:text-4xl font-black tracking-tighter uppercase">
+              Clean license, every time
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 border-t border-l border-border">
+            {licensePoints.map((pt, i) => (
+              <div
+                key={i}
+                className="group p-5 md:p-8 border-b border-r border-border bg-card hover:bg-foreground hover:text-background transition-colors"
+                data-reveal="up"
+                style={{ "--rd": `${i * 90}ms` } as React.CSSProperties}
+              >
+                <div className="flex items-start justify-between mb-5 md:mb-8">
+                  <pt.icon className="w-5 h-5" strokeWidth={1.5} />
+                  <span className="font-mono text-[10px] uppercase tracking-[0.25em] opacity-50">/{pt.n}</span>
+                </div>
+                <h3 className="font-display font-black text-lg md:text-xl uppercase mb-2 md:mb-3 leading-tight">{pt.title}</h3>
+                <p className="text-sm opacity-70 leading-relaxed">{pt.desc}</p>
+              </div>
+            ))}
+          </div>
+          <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 py-8 md:py-12" data-reveal="up">
             <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
               /// Every beat ships with a clean license
             </p>
-            <p className="text-muted-foreground text-xs max-w-sm text-right leading-relaxed">
+            <p className="text-muted-foreground text-xs max-w-sm md:text-right leading-relaxed">
               Each purchase comes with a licensing agreement written in plain language, so none of the risk lands on you.
             </p>
           </div>
@@ -165,4 +167,3 @@ const Beats = () => {
 };
 
 export default Beats;
- 
