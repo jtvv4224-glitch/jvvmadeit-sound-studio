@@ -76,7 +76,7 @@ export const Hero = () => {
           </h1>
 
           <p className="text-base md:text-xl text-muted-foreground max-w-xl leading-relaxed">
-            Every kit built from scratch by <span className="text-foreground font-semibold">JVVMADEIT</span> — layered,
+            Every kit built from scratch by <span className="text-foreground font-semibold">JVVMADEIT</span>,&nbsp;layered,
             mixed and mastered to 32-bit wav. Preview it, load it, and make something nobody's heard before.
           </p>
 
