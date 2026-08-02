@@ -76,8 +76,8 @@ export const Hero = () => {
           </h1>
 
           <p className="text-base md:text-xl text-muted-foreground max-w-xl leading-relaxed">
-            Every kit built from scratch by <span className="text-foreground font-semibold">JVVMADEIT</span>, sampled,
-            layered, and mixed to 32-bit wav quality. If you've heard it on Splice or YouTube, it's not here.
+            Every kit built from scratch by <span className="text-foreground font-semibold">JVVMADEIT</span>, layered,
+            mixed and mastered to 32-bit wav quality. If you've heard it on Splice or YouTube, it's not here.
           </p>
 
           <div className="flex flex-wrap gap-3">
