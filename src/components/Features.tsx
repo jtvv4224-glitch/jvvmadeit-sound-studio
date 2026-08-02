@@ -36,10 +36,10 @@ export const Features = () => (
           /// 02 : Why JVVMADEIT
         </div>
         <h2 className="text-5xl md:text-7xl font-black tracking-tighter uppercase">
-          Built for <span className="text-stroke">quality.</span>
+          Built for <span className="text-stroke">QUALITY</span>
         </h2>
       <p className="mt-6 text-muted-foreground text-lg max-w-xl leading-relaxed">
-        Every kit here is tight, processed, and ready to drop into a session. Sounds that fit the record you're actually making.
+        Every kit here is tight, processed, and ready to drop into a session. Sounds that fit the track you're actually making.
       </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border-t border-l border-border">
