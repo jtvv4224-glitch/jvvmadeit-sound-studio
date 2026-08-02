@@ -12,6 +12,7 @@ export const AudioPlayer = ({ src, label }: AudioPlayerProps) => {
   const [progress, setProgress] = useState(0);
   const [duration, setDuration] = useState(0);
   const [current, setCurrent] = useState(0);
+  const [scrubbing, setScrubbing] = useState(false);
 
   useEffect(() => {
     const a = audioRef.current;
