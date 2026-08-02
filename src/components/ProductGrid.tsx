@@ -33,7 +33,7 @@ export const ProductGrid = () => {
             </h2>
           </div>
           <p className="text-muted-foreground max-w-md text-sm md:text-base" data-reveal="right" style={{ "--rd": "120ms" } as React.CSSProperties}>
-            Small kits built to actually get used. Every sound was sourced, layered, and processed by JVVMADEIT, and none of it is sitting on Splice.
+            Small kits built to get used. Every sound was sourced, mixed and mastered from scratch by JVVMADEIT.
           </p>
         </div>
 
