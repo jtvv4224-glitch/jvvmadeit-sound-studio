@@ -8,6 +8,7 @@ import { AudioPlayer } from "@/components/AudioPlayer";
 import { PRODUCT_BY_HANDLE_QUERY, storefrontApiRequest } from "@/lib/shopify";
 import { useCartStore } from "@/stores/cartStore";
 import { toast } from "sonner";
+import diamondAudio from "@/assets/diamond.mp3.asset.json";
 
 const ProductDetail = () => {
   const { handle } = useParams();
@@ -88,6 +89,9 @@ const ProductDetail = () => {
               )}
               {(product.handle?.toLowerCase().includes("quantum") || product.title?.toLowerCase().includes("quantum")) && (
                 <AudioPlayer src="/audio/JVV%20MADE%20IT%20-%20CHE%20MELODIC%20TYPE%20BEAT%20-%20QUANTUM.mp3" label="PREVIEW - TAGGED" />
+              )}
+              {(product.handle?.toLowerCase().includes("diamond") || product.handle?.toLowerCase().includes("prettifun") || product.title?.toLowerCase().includes("diamond") || product.title?.toLowerCase().includes("prettifun")) && (
+                <AudioPlayer src={diamondAudio.url} label="PREVIEW - TAGGED" />
               )}
               <Button onClick={handleAdd} disabled={isLoading || !variant} size="lg" className="rounded-none h-14 px-8 bg-foreground text-background hover:bg-bone font-bold uppercase tracking-wider">
                 {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <><Plus className="w-5 h-5 mr-2" />Add to Cart</>}
