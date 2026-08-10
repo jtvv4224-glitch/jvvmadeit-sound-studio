@@ -11,6 +11,7 @@ import { toast } from "sonner";
 import diamondAudio from "@/assets/diamond.mp3.asset.json";
 import quantumAudio from "@/assets/quantum.mp3.asset.json";
 import ghostAudio from "@/assets/ghost.mp3.asset.json";
+import coastAudio from "@/assets/coast.mp3.asset.json";
 
 const ProductDetail = () => {
   const { handle } = useParams();
