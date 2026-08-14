@@ -3,6 +3,7 @@ import { ShoppingCart, Minus, Plus, Trash2, ExternalLink, Loader2 } from "lucide
 import { Button } from "@/components/ui/button";
 import { useCartStore } from "@/stores/cartStore";
 import { useCartSync } from "@/hooks/useCartSync";
+import { Seo } from "@/components/Seo";
 
 const CartPage = () => {
   useCartSync();
@@ -19,6 +20,11 @@ const CartPage = () => {
 
   return (
     <div className="min-h-screen bg-background pt-24 pb-16">
+      <Seo
+        title="Your Cart — JVVMADEIT"
+        description="Review the drum kits and beats in your JVVMADEIT cart before checking out securely."
+        path="/cart"
+      />
       <div className="container">
         <div className="border-b border-border pb-6 mb-8" data-reveal="up">
           <h1 className="font-display text-5xl uppercase tracking-tight">Your Cart</h1>
@@ -55,7 +61,7 @@ const CartPage = () => {
                     {item.product.node.images?.edges?.[0]?.node && (
                       <img
                         src={item.product.node.images.edges[0].node.url}
-                        alt={item.product.node.title}
+                        alt={`${item.product.node.title} cover artwork`}
                         className="w-full h-full object-cover invert-img"
                       />
                     )}
@@ -74,6 +80,7 @@ const CartPage = () => {
                       variant="ghost"
                       size="icon"
                       className="h-6 w-6 rounded-none"
+                      aria-label={`Remove ${item.product.node.title} from cart`}
                       onClick={() => removeItem(item.variantId)}
                     >
                       <Trash2 className="h-3 w-3" />
@@ -83,6 +90,7 @@ const CartPage = () => {
                         variant="outline"
                         size="icon"
                         className="h-6 w-6 rounded-none"
+                        aria-label={`Decrease quantity of ${item.product.node.title}`}
                         onClick={() => updateQuantity(item.variantId, item.quantity - 1)}
                       >
                         <Minus className="h-3 w-3" />
@@ -92,6 +100,7 @@ const CartPage = () => {
                         variant="outline"
                         size="icon"
                         className="h-6 w-6 rounded-none"
+                        aria-label={`Increase quantity of ${item.product.node.title}`}
                         onClick={() => updateQuantity(item.variantId, item.quantity + 1)}
                       >
                         <Plus className="h-3 w-3" />

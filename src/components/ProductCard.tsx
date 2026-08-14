@@ -40,7 +40,7 @@ export const ProductCard = ({ product, index = 0 }: { product: ShopifyProduct; i
           {img ? (
             <img
               src={img.url}
-              alt={img.altText || product.node.title}
+              alt={img.altText || `${product.node.title} cover artwork by JVVMADEIT`}
               loading="lazy"
               className="w-full h-full object-cover invert-img transition-all duration-700 group-hover:scale-110"
             />
@@ -79,6 +79,7 @@ export const ProductCard = ({ product, index = 0 }: { product: ShopifyProduct; i
             <Button
               onClick={handleAdd}
               disabled={isLoading || !variant}
+              aria-label={`Add ${product.node.title} to cart`}
               size="icon"
               className="h-9 w-9 md:h-12 md:w-12 rounded-none bg-foreground text-background hover:bg-bone"
             >

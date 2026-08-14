@@ -4,6 +4,7 @@ import { Footer } from "@/components/Footer";
 import { ProductCard } from "@/components/ProductCard";
 import { ShopifyProduct, STOREFRONT_QUERY, storefrontApiRequest } from "@/lib/shopify";
 import { useCartSync } from "@/hooks/useCartSync";
+import { Seo } from "@/components/Seo";
 import { Loader2, ShieldCheck, Music2, Layers } from "lucide-react";
 
 const licensePoints = [
@@ -60,6 +61,11 @@ const Beats = () => {
 
   return (
     <main className="relative min-h-screen grain-fixed">
+      <Seo
+        title="Beats by JVVMADEIT — Type Beats &amp; Instrumentals"
+        description="Buy tagged and untagged type beats by JVVMADEIT. Trap, rage and melodic instrumentals with a clean license on every purchase."
+        path="/beats"
+      />
       <Navbar />
 
       {/* Page header */}
