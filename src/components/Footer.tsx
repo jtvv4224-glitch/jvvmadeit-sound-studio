@@ -30,12 +30,7 @@ export const Footer = () => (
         <ul className="space-y-2 text-sm uppercase font-medium">
           <li>
             <Link to="/#kits" className="hover:text-foreground text-muted-foreground transition-colors">
-              Drum Kits
-            </Link>
-          </li>
-          <li>
-            <Link to="/#kits" className="hover:text-foreground text-muted-foreground transition-colors">
-              Accent Kits
+              Kits
             </Link>
           </li>
           <li>
