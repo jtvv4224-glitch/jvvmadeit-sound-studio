@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Instagram, Youtube } from "lucide-react";
 
 const TikTokIcon = () => (
@@ -28,19 +29,19 @@ export const Footer = () => (
         <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">/// Catalog</div>
         <ul className="space-y-2 text-sm uppercase font-medium">
           <li>
-            <a href="#kits" className="hover:text-foreground text-muted-foreground transition-colors">
+            <Link to="/#kits" className="hover:text-foreground text-muted-foreground transition-colors">
               Drum Kits
-            </a>
+            </Link>
           </li>
           <li>
-            <a href="#kits" className="hover:text-foreground text-muted-foreground transition-colors">
+            <Link to="/#kits" className="hover:text-foreground text-muted-foreground transition-colors">
               Accent Kits
-            </a>
+            </Link>
           </li>
           <li>
-            <a href="/beats" className="hover:text-foreground text-muted-foreground transition-colors">
+            <Link to="/beats" className="hover:text-foreground text-muted-foreground transition-colors">
               Beats
-            </a>
+            </Link>
           </li>
         </ul>
       </div>
