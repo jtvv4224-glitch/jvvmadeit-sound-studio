@@ -4,6 +4,7 @@ import { Marquee } from "@/components/Marquee";
 import { ProductGrid } from "@/components/ProductGrid";
 import { Features } from "@/components/Features";
 import { Footer } from "@/components/Footer";
+import { Seo } from "@/components/Seo";
 
 import { useCartSync } from "@/hooks/useCartSync";
 import bannerTypeBeat from "@/assets/banner-typebeat.png";
@@ -13,6 +14,12 @@ const Index = () => {
   useCartSync();
   return (
     <main className="relative min-h-screen grain-fixed">
+      <Seo
+        title="JVVMADEIT: Drum Kits &amp; Sample Packs"
+        description="Royalty-free trap drum kits and accent kits by JVVMADEIT. Built from scratch, layered, mixed and mastered to 32-bit wav."
+        path="/"
+      />
+      
       
       <Navbar />
       <Hero />
