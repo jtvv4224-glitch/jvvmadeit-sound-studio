@@ -7,6 +7,7 @@ import { Footer } from "@/components/Footer";
 import { AudioPlayer } from "@/components/AudioPlayer";
 import { PRODUCT_BY_HANDLE_QUERY, storefrontApiRequest } from "@/lib/shopify";
 import { useCartStore } from "@/stores/cartStore";
+import { Seo } from "@/components/Seo";
 import { toast } from "sonner";
 import diamondAudio from "@/assets/diamond.mp3.asset.json";
 import quantumAudio from "@/assets/quantum.mp3.asset.json";
@@ -47,6 +48,29 @@ const ProductDetail = () => {
 
   return (
     <main className="relative min-h-screen grain">
+      {product && (
+        <Seo
+          title={`${product.title} — JVVMADEIT`.slice(0, 60)}
+          description={(product.description || `${product.title} by JVVMADEIT. Built from scratch, mixed and mastered to 32-bit wav.`).slice(0, 155)}
+          path={`/product/${product.handle}`}
+          image={img?.url}
+          jsonLd={{
+            "@context": "https://schema.org",
+            "@type": "Product",
+            name: product.title,
+            image: img?.url ? [img.url] : undefined,
+            description: product.description || `${product.title} by JVVMADEIT.`,
+            brand: { "@type": "Brand", name: "JVVMADEIT" },
+            offers: {
+              "@type": "Offer",
+              price: parseFloat(product.priceRange.minVariantPrice.amount).toFixed(2),
+              priceCurrency: product.priceRange.minVariantPrice.currencyCode,
+              url: `https://jvvmadeitstash.com/product/${product.handle}`,
+              availability: "https://schema.org/InStock",
+            },
+          }}
+        />
+      )}
       <Navbar />
       <section className="container pt-32 pb-16">
         <Link to="/" className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.25em] text-muted-foreground hover:text-foreground mb-8">
