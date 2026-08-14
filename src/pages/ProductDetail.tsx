@@ -61,7 +61,7 @@ const ProductDetail = () => {
           <div className="grid md:grid-cols-2 gap-12">
             <div className="relative" data-reveal="left">
               <div className="border border-border overflow-hidden grain">
-                {img ? <img src={img.url} alt={img.altText || product.title} className="w-full h-auto invert-img" /> : <div className="aspect-square bg-secondary" />}
+                {img ? <img src={img.url} alt={img.altText || `${product.title} cover artwork by JVVMADEIT`} className="w-full h-auto invert-img" /> : <div className="aspect-square bg-secondary" />}
               </div>
             </div>
             <div className="space-y-6" data-reveal="right" style={{ "--rd": "120ms" } as React.CSSProperties}>
