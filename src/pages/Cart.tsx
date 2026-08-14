@@ -3,6 +3,7 @@ import { ShoppingCart, Minus, Plus, Trash2, ExternalLink, Loader2 } from "lucide
 import { Button } from "@/components/ui/button";
 import { useCartStore } from "@/stores/cartStore";
 import { useCartSync } from "@/hooks/useCartSync";
+import { Seo } from "@/components/Seo";
 
 const CartPage = () => {
   useCartSync();
@@ -19,6 +20,11 @@ const CartPage = () => {
 
   return (
     <div className="min-h-screen bg-background pt-24 pb-16">
+      <Seo
+        title="Your Cart — JVVMADEIT"
+        description="Review the drum kits and beats in your JVVMADEIT cart before checking out securely."
+        path="/cart"
+      />
       <div className="container">
         <div className="border-b border-border pb-6 mb-8" data-reveal="up">
           <h1 className="font-display text-5xl uppercase tracking-tight">Your Cart</h1>
