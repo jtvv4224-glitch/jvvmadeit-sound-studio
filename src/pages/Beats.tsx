@@ -4,6 +4,7 @@ import { Footer } from "@/components/Footer";
 import { ProductCard } from "@/components/ProductCard";
 import { ShopifyProduct, STOREFRONT_QUERY, storefrontApiRequest } from "@/lib/shopify";
 import { useCartSync } from "@/hooks/useCartSync";
+import { Seo } from "@/components/Seo";
 import { Loader2, ShieldCheck, Music2, Layers } from "lucide-react";
 
 const licensePoints = [
