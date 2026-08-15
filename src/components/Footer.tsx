@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import logoAsset from "@/assets/jvv-logo.jpeg.asset.json";
 import { Instagram, Youtube } from "lucide-react";
 
 const TikTokIcon = () => (
@@ -18,7 +19,11 @@ export const Footer = () => (
     <div className="container grid md:grid-cols-3 gap-12">
       <div data-reveal="up">
         <div className="flex items-center gap-2 mb-4">
-          <div className="w-9 h-9 bg-foreground text-background flex items-center justify-center font-black">J</div>
+          <img
+            src={logoAsset.url}
+            alt="JVVMADEIT"
+            className="w-9 h-9 rounded-full object-cover"
+          />
           <span className="font-display font-black text-lg uppercase tracking-wider">JVVMADEIT</span>
         </div>
         <p className="text-sm text-muted-foreground max-w-xs">
