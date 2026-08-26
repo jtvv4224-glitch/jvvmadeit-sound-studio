@@ -14,6 +14,7 @@ import quantumAudio from "@/assets/quantum.mp3.asset.json";
 import ghostAudio from "@/assets/ghost.mp3.asset.json";
 import coastAudio from "@/assets/coast.mp3.asset.json";
 import victoryAudio from "@/assets/victory.mp3.asset.json";
+import sunriseAudio from "@/assets/sunrise.mp3.asset.json";
 
 const ProductDetail = () => {
   const { handle } = useParams();
