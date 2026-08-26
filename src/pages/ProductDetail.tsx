@@ -14,6 +14,7 @@ import quantumAudio from "@/assets/quantum.mp3.asset.json";
 import ghostAudio from "@/assets/ghost.mp3.asset.json";
 import coastAudio from "@/assets/coast.mp3.asset.json";
 import victoryAudio from "@/assets/victory.mp3.asset.json";
+import sunriseAudio from "@/assets/sunrise.mp3.asset.json";
 
 const ProductDetail = () => {
   const { handle } = useParams();
@@ -129,6 +130,9 @@ const ProductDetail = () => {
               )}
               {(product.handle?.toLowerCase().includes("victory") || product.handle?.toLowerCase().includes("metro-boomin") || product.handle?.toLowerCase().includes("metro boomin") || product.title?.toLowerCase().includes("victory") || product.title?.toLowerCase().includes("metro-boomin") || product.title?.toLowerCase().includes("metro boomin")) && (
                 <AudioPlayer src={victoryAudio.url} label="PREVIEW - TAGGED" />
+              )}
+              {(product.handle?.toLowerCase().includes("sunrise") || product.title?.toLowerCase().includes("sunrise")) && (
+                <AudioPlayer src={sunriseAudio.url} label="PREVIEW - TAGGED" />
               )}
               <Button onClick={handleAdd} disabled={isLoading || !variant} size="lg" className="rounded-none h-14 px-8 bg-foreground text-background hover:bg-bone font-bold uppercase tracking-wider">
                 {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <><Plus className="w-5 h-5 mr-2" />Add to Cart</>}
