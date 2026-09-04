@@ -107,7 +107,7 @@ const ProductDetail = () => {
               {(product.handle?.toLowerCase().includes("nine-vicious") || product.title?.toLowerCase().includes("nine vicious")) && (
                 <AudioPlayer src="/audio/nine-vicious-why.mp3" label="PREVIEW - TAGGED" />
               )}
-              {(product.handle?.toLowerCase().includes("lelo") || product.handle?.toLowerCase().includes("crystal") || product.title?.toLowerCase().includes("lelo") || product.title?.toLowerCase().includes("crystal")) && (
+              {(product.handle?.toLowerCase().includes("crystal") || product.title?.toLowerCase().includes("crystal")) && (
                 <AudioPlayer src="/audio/lelo-crystal.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("top-floor") || product.title?.toLowerCase().includes("top floor")) && (
