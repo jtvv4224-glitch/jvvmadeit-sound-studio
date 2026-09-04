@@ -17,6 +17,7 @@ import victoryAudio from "@/assets/victory.mp3.asset.json";
 import sunriseAudio from "@/assets/sunrise.mp3.asset.json";
 import constellationAudio from "@/assets/constellation.mp3.asset.json";
 import leteAudio from "@/assets/lete.mp3.asset.json";
+import tempoAudio from "@/assets/tempo.mp3.asset.json";
 
 const ProductDetail = () => {
   const { handle } = useParams();
