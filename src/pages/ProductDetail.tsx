@@ -20,6 +20,7 @@ import leteAudio from "@/assets/lete.mp3.asset.json";
 import tempoAudio from "@/assets/tempo.mp3.asset.json";
 import clubAudio from "@/assets/club.mp3.asset.json";
 import pixelAudio from "@/assets/pixel.mp3.asset.json";
+import truthAudio from "@/assets/truth.mp3.asset.json";
 
 const ProductDetail = () => {
   const { handle } = useParams();
