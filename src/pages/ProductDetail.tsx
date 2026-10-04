@@ -20,6 +20,7 @@ import leteAudio from "@/assets/lete.mp3.asset.json";
 import tempoAudio from "@/assets/tempo.mp3.asset.json";
 import clubAudio from "@/assets/club.mp3.asset.json";
 import pixelAudio from "@/assets/pixel.mp3.asset.json";
+import alpsAudio from "@/assets/alps.mp3.asset.json";
 import palmsAudio from "@/assets/palms.mp3.asset.json";
 import truthAudio from "@/assets/truth.mp3.asset.json";
 
@@ -155,6 +156,9 @@ const ProductDetail = () => {
               )}
               {(product.handle?.toLowerCase().includes("pixel") || product.title?.toLowerCase().includes("pixel")) && (
                 <AudioPlayer src={pixelAudio.url} label="PREVIEW - TAGGED" />
+              )}
+              {(product.handle?.toLowerCase().includes("alps") || product.title?.toLowerCase().includes("alps")) && (
+                <AudioPlayer src={alpsAudio.url} label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("palms") || product.title?.toLowerCase().includes("palms")) && (
                 <AudioPlayer src={palmsAudio.url} label="PREVIEW - TAGGED" />
