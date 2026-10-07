@@ -23,6 +23,7 @@ import pixelAudio from "@/assets/pixel.mp3.asset.json";
 import alpsAudio from "@/assets/alps.mp3.asset.json";
 import palmsAudio from "@/assets/palms.mp3.asset.json";
 import truthAudio from "@/assets/truth.mp3.asset.json";
+import vanishedAudio from "@/assets/vanished.mp3.asset.json";
 
 const ProductDetail = () => {
   const { handle } = useParams();
@@ -121,8 +122,11 @@ const ProductDetail = () => {
               {(product.handle?.toLowerCase().includes("oasis") || product.title?.toLowerCase().includes("oasis")) && (
                 <AudioPlayer src="/audio/oasis-sunset.mp3" label="SUNSET - MADE WITH THIS KIT" />
               )}
-              {(product.handle?.toLowerCase().includes("ken-carson") || product.handle?.toLowerCase().includes("xperiment") || product.handle?.toLowerCase().includes("lab") || product.title?.toLowerCase().includes("ken carson") || product.title?.toLowerCase().includes("xperiment") || product.title?.toLowerCase().includes("lab")) && (
+              {((product.handle?.toLowerCase().includes("ken-carson") || product.handle?.toLowerCase().includes("xperiment") || product.handle?.toLowerCase().includes("lab") || product.title?.toLowerCase().includes("ken carson") || product.title?.toLowerCase().includes("xperiment") || product.title?.toLowerCase().includes("lab")) && !product.handle?.toLowerCase().includes("vanished") && !product.title?.toLowerCase().includes("vanished")) && (
                 <AudioPlayer src="/audio/ken-carson-lab.mp3" label="PREVIEW - TAGGED" />
+              )}
+              {(product.handle?.toLowerCase().includes("vanished") || product.title?.toLowerCase().includes("vanished")) && (
+                <AudioPlayer src={vanishedAudio.url} label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("quantum") || product.title?.toLowerCase().includes("quantum")) && (
                 <AudioPlayer src={quantumAudio.url} label="PREVIEW - TAGGED" />
