@@ -1,11 +1,18 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ProductCard } from "@/components/ProductCard";
 import { ShopifyProduct, STOREFRONT_QUERY, storefrontApiRequest } from "@/lib/shopify";
 import { useCartSync } from "@/hooks/useCartSync";
 import { Seo } from "@/components/Seo";
-import { Loader2, ShieldCheck, Music2, Layers } from "lucide-react";
+import { Loader2, ShieldCheck, Music2, Layers, ArrowUpDown, ChevronDown } from "lucide-react";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuRadioGroup,
+  DropdownMenuRadioItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 
 const licensePoints = [
   {
@@ -28,10 +35,39 @@ const licensePoints = [
   },
 ];
 
+type SortKey = "newest" | "oldest" | "price-high" | "price-low" | "az";
+
+const sortOptions: { key: SortKey; label: string }[] = [
+  { key: "newest", label: "Date Added: New First" },
+  { key: "oldest", label: "Date Added: Old First" },
+  { key: "price-high", label: "Price: High to Low" },
+  { key: "price-low", label: "Price: Low to High" },
+  { key: "az", label: "Name: A to Z" },
+];
+
 const Beats = () => {
   useCartSync();
   const [products, setProducts] = useState<ShopifyProduct[]>([]);
   const [loading, setLoading] = useState(true);
+  const [sort, setSort] = useState<SortKey>("newest");
+
+  const sorted = useMemo(() => {
+    const list = [...products];
+    const price = (p: ShopifyProduct) => parseFloat(p.node.priceRange.minVariantPrice.amount);
+    const time = (p: ShopifyProduct) => (p.node.createdAt ? new Date(p.node.createdAt).getTime() : 0);
+    switch (sort) {
+      case "price-high":
+        return list.sort((a, b) => price(b) - price(a));
+      case "price-low":
+        return list.sort((a, b) => price(a) - price(b));
+      case "oldest":
+        return list.sort((a, b) => time(a) - time(b));
+      case "az":
+        return list.sort((a, b) => a.node.title.localeCompare(b.node.title));
+      default:
+        return list.sort((a, b) => time(b) - time(a));
+    }
+  }, [products, sort]);
 
   useEffect(() => {
     (async () => {
@@ -104,6 +140,46 @@ const Beats = () => {
             </p>
           </div>
 
+          {/* Sort toolbar */}
+          <div
+            className="flex flex-wrap items-center justify-between gap-3 mb-6 md:mb-10 pb-4 border-b border-border"
+            data-reveal="up"
+          >
+            <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
+              /// {sorted.length} {sorted.length === 1 ? "Beat" : "Beats"}
+            </div>
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <button
+                  type="button"
+                  aria-label="Sort beats"
+                  className="group flex items-center gap-2 md:gap-3 border border-border bg-card px-3 py-2 md:px-4 md:py-2.5 font-mono text-[10px] uppercase tracking-[0.25em] transition-colors hover:border-foreground hover:bg-foreground hover:text-background"
+                >
+                  <ArrowUpDown className="w-3 h-3" />
+                  <span className="text-muted-foreground group-hover:text-background">Sort</span>
+                  <span>{sortOptions.find((o) => o.key === sort)?.label}</span>
+                  <ChevronDown className="w-3 h-3 transition-transform group-data-[state=open]:rotate-180" />
+                </button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent
+                align="end"
+                className="rounded-none min-w-[240px] border-border bg-background p-1"
+              >
+                <DropdownMenuRadioGroup value={sort} onValueChange={(v) => setSort(v as SortKey)}>
+                  {sortOptions.map((o) => (
+                    <DropdownMenuRadioItem
+                      key={o.key}
+                      value={o.key}
+                      className="rounded-none cursor-pointer font-mono text-[10px] uppercase tracking-[0.2em] gap-2"
+                    >
+                      {o.label}
+                    </DropdownMenuRadioItem>
+                  ))}
+                </DropdownMenuRadioGroup>
+              </DropdownMenuContent>
+            </DropdownMenu>
+          </div>
+
           {loading ? (
             <div className="flex items-center justify-center py-32">
               <Loader2 className="w-6 h-6 animate-spin" />
@@ -120,7 +196,7 @@ const Beats = () => {
             </div>
           ) : (
             <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 md:gap-5">
-              {products.map((p, i) => (
+              {sorted.map((p, i) => (
                 <ProductCard key={p.node.id} product={p} index={i} />
               ))}
             </div>
