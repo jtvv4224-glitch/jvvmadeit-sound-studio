@@ -140,6 +140,46 @@ const Beats = () => {
             </p>
           </div>
 
+          {/* Sort toolbar */}
+          <div
+            className="flex flex-wrap items-center justify-between gap-3 mb-6 md:mb-10 pb-4 border-b border-border"
+            data-reveal="up"
+          >
+            <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
+              /// {sorted.length} {sorted.length === 1 ? "Beat" : "Beats"}
+            </div>
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <button
+                  type="button"
+                  aria-label="Sort beats"
+                  className="group flex items-center gap-2 md:gap-3 border border-border bg-card px-3 py-2 md:px-4 md:py-2.5 font-mono text-[10px] uppercase tracking-[0.25em] transition-colors hover:border-foreground hover:bg-foreground hover:text-background"
+                >
+                  <ArrowUpDown className="w-3 h-3" />
+                  <span className="text-muted-foreground group-hover:text-background">Sort</span>
+                  <span>{sortOptions.find((o) => o.key === sort)?.label}</span>
+                  <ChevronDown className="w-3 h-3 transition-transform group-data-[state=open]:rotate-180" />
+                </button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent
+                align="end"
+                className="rounded-none min-w-[240px] border-border bg-background p-1"
+              >
+                <DropdownMenuRadioGroup value={sort} onValueChange={(v) => setSort(v as SortKey)}>
+                  {sortOptions.map((o) => (
+                    <DropdownMenuRadioItem
+                      key={o.key}
+                      value={o.key}
+                      className="rounded-none cursor-pointer font-mono text-[10px] uppercase tracking-[0.2em] gap-2"
+                    >
+                      {o.label}
+                    </DropdownMenuRadioItem>
+                  ))}
+                </DropdownMenuRadioGroup>
+              </DropdownMenuContent>
+            </DropdownMenu>
+          </div>
+
           {loading ? (
             <div className="flex items-center justify-center py-32">
               <Loader2 className="w-6 h-6 animate-spin" />
