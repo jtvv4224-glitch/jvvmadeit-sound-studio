@@ -35,10 +35,39 @@ const licensePoints = [
   },
 ];
 
+type SortKey = "newest" | "oldest" | "price-high" | "price-low" | "az";
+
+const sortOptions: { key: SortKey; label: string }[] = [
+  { key: "newest", label: "Date Added: New First" },
+  { key: "oldest", label: "Date Added: Old First" },
+  { key: "price-high", label: "Price: High to Low" },
+  { key: "price-low", label: "Price: Low to High" },
+  { key: "az", label: "Name: A to Z" },
+];
+
 const Beats = () => {
   useCartSync();
   const [products, setProducts] = useState<ShopifyProduct[]>([]);
   const [loading, setLoading] = useState(true);
+  const [sort, setSort] = useState<SortKey>("newest");
+
+  const sorted = useMemo(() => {
+    const list = [...products];
+    const price = (p: ShopifyProduct) => parseFloat(p.node.priceRange.minVariantPrice.amount);
+    const time = (p: ShopifyProduct) => (p.node.createdAt ? new Date(p.node.createdAt).getTime() : 0);
+    switch (sort) {
+      case "price-high":
+        return list.sort((a, b) => price(b) - price(a));
+      case "price-low":
+        return list.sort((a, b) => price(a) - price(b));
+      case "oldest":
+        return list.sort((a, b) => time(a) - time(b));
+      case "az":
+        return list.sort((a, b) => a.node.title.localeCompare(b.node.title));
+      default:
+        return list.sort((a, b) => time(b) - time(a));
+    }
+  }, [products, sort]);
 
   useEffect(() => {
     (async () => {
