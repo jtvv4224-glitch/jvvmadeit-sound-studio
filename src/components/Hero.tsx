@@ -18,7 +18,7 @@ export const Hero = () => {
   useEffect(() => {
     (async () => {
       try {
-        const data = await storefrontApiRequest(STOREFRONT_QUERY, { first: 1, query: "title:COSMOS*" });
+        const data = await storefrontApiRequest(STOREFRONT_QUERY, { first: 1, query: "title:MIDI*" });
         setProduct(data?.data?.products?.edges?.[0] || null);
       } catch (e) {
         console.error(e);
@@ -31,7 +31,8 @@ export const Hero = () => {
   const variant = product?.node.variants.edges[0]?.node;
   const img = product?.node.images.edges[0]?.node;
   const price = product?.node.priceRange.minVariantPrice;
-  const cleanTitle = product?.node.title?.replace(/^DRUM KIT\s*[-:]\s*/i, "") || "COSMOS";
+  const cleanTitle = product?.node.title?.replace(/^(DRUM|MIDI)\s*KIT\s*[-:]\s*/i, "") || "VICTORY";
+  const kindLabel = product?.node.title?.toUpperCase().includes("MIDI") ? "MIDI Kit" : "Drum Kit";
 
   const handleAdd = async () => {
     if (!product || !variant) return;
@@ -147,7 +148,7 @@ export const Hero = () => {
               ) : (
                 <img
                   src={heroFallback}
-                  alt="COSMOS drum kit"
+                  alt="Featured kit by JVVMADEIT"
                   className="w-full h-auto aspect-square object-cover invert-img"
                 />
               )}
@@ -159,7 +160,7 @@ export const Hero = () => {
                 <div>
                   <h2 className="font-display font-black text-lg leading-none uppercase">{cleanTitle}</h2>
                   <div className="font-mono text-[9px] uppercase tracking-[0.25em] text-muted-foreground mt-0.5">
-                    Drum Kit
+                    {kindLabel}
                   </div>
                 </div>
                 <div className="text-right">
