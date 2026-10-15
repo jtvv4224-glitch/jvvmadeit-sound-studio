@@ -140,7 +140,7 @@ const ProductDetail = () => {
               {(product.handle?.toLowerCase().includes("coast") || product.handle?.toLowerCase().includes("slayrrex") || product.title?.toLowerCase().includes("coast") || product.title?.toLowerCase().includes("slayrrex")) && (
                 <AudioPlayer src={coastAudio.url} label="PREVIEW - TAGGED" />
               )}
-              {(product.handle?.toLowerCase().includes("victory") || product.handle?.toLowerCase().includes("metro-boomin") || product.handle?.toLowerCase().includes("metro boomin") || product.title?.toLowerCase().includes("victory") || product.title?.toLowerCase().includes("metro-boomin") || product.title?.toLowerCase().includes("metro boomin")) && (
+              {((product.handle?.toLowerCase().includes("victory") || product.handle?.toLowerCase().includes("metro-boomin") || product.handle?.toLowerCase().includes("metro boomin") || product.title?.toLowerCase().includes("victory") || product.title?.toLowerCase().includes("metro-boomin") || product.title?.toLowerCase().includes("metro boomin")) && !product.handle?.toLowerCase().includes("midi") && !product.title?.toLowerCase().includes("midi")) && (
                 <AudioPlayer src={victoryAudio.url} label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("sunrise") || product.title?.toLowerCase().includes("sunrise")) && (
