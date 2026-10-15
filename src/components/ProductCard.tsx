@@ -28,6 +28,19 @@ export const ProductCard = ({ product, index = 0 }: { product: ShopifyProduct; i
 
   const num = String(index + 1).padStart(3, "0");
 
+  const title = product.node.title.toUpperCase();
+  const handle = (product.node.handle || "").toUpperCase();
+  const badge =
+    title.includes("MIDI") || handle.includes("MIDI")
+      ? "MIDI KIT"
+      : title.includes("COSMOS")
+        ? "DRUM KIT"
+        : title.includes("OASIS")
+          ? "ACCENT KIT"
+          : "BEAT";
+
+
+
   return (
     <Link
       to={`/product/${product.node.handle}`}
@@ -54,12 +67,9 @@ export const ProductCard = ({ product, index = 0 }: { product: ShopifyProduct; i
             /{num}
           </div>
           <div className="absolute top-0 right-0 px-3 py-1.5 border-l border-b border-border bg-background/70 backdrop-blur text-[10px] font-mono uppercase tracking-[0.2em]">
-            {product.node.title.toUpperCase().includes("COSMOS")
-              ? "DRUM KIT"
-              : product.node.title.toUpperCase().includes("OASIS")
-                ? "ACCENT KIT"
-                : "BEAT"}
+            {badge}
           </div>
+
         </div>
 
         <div className="p-3 md:p-5 space-y-2 md:space-y-3 border-t border-border">
