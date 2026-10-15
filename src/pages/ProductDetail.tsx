@@ -24,6 +24,7 @@ import alpsAudio from "@/assets/alps.mp3.asset.json";
 import palmsAudio from "@/assets/palms.mp3.asset.json";
 import truthAudio from "@/assets/truth.mp3.asset.json";
 import vanishedAudio from "@/assets/vanished.mp3.asset.json";
+import starAudio from "@/assets/star.mp3.asset.json";
 
 const ProductDetail = () => {
   const { handle } = useParams();
@@ -169,6 +170,9 @@ const ProductDetail = () => {
               )}
               {(((product.handle?.toLowerCase().includes("slayr") || product.title?.toLowerCase().includes("slayr")) && !product.handle?.toLowerCase().includes("coast") && !product.title?.toLowerCase().includes("coast")) || product.handle?.toLowerCase().includes("truth") || product.title?.toLowerCase().includes("truth")) && (
                 <AudioPlayer src={truthAudio.url} label="PREVIEW - TAGGED" />
+              )}
+              {(product.handle?.toLowerCase().includes("star") || product.title?.toLowerCase().includes("star")) && (
+                <AudioPlayer src={starAudio.url} label="PREVIEW - TAGGED" />
               )}
               <Button onClick={handleAdd} disabled={isLoading || !variant} size="lg" className="rounded-none h-14 px-8 bg-foreground text-background hover:bg-bone font-bold uppercase tracking-wider">
                 {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <><Plus className="w-5 h-5 mr-2" />Add to Cart</>}
