@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "run_id": "01a289e5-0257-7007-a463-7d888730778a",
+  "refreshed_at": "2026-12-18T16:05:54.895455187Z",
+  "nudged_at": "2026-12-18T16:03:36.15Z",
+  "period": "Dec 11 to Dec 18, 2026",
+  "window": {
+    "from": "2026-12-11",
+    "to": "2026-12-18",
+    "visits": 19
+  },
+  "reports": [],
+  "steps": [
+    {
+      "id": "share-product-pages-on-socials",
+      "lane": "reach",
+      "title": "Share a kit or beat page in your social posts",
+      "status": "open",
+      "why": "18 of 19 visits arrived without coming from another site, and 1 came from your Shopify store.",
+      "problem": "Few producers reach the store yet",
+      "cause": "The likely cause is that few producers who hear your previews know the store's address, so they can't get to a kit or beat page.",
+      "kind": "change",
+      "source": "growth",
+      "target": {
+        "metric": "Orders completed through Shopify checkout each week",
+        "window_days": 14
+      },
+      "cta": "Post a beat with its link",
+      "change": "Put that beat's own page address in your Instagram, TikTok and YouTube posts, so fans land on it.",
+      "message": "Help me bring producers from my Instagram, TikTok and YouTube to my store. Pick my newest kit or beat, write a short post and caption for each platform, and give me a link to its product page tagged per platform so I can see which one sends visits. Only 19 visits reached the store from Dec 11 to Dec 18, and 18 of them came from no other site. This is step share-product-pages-on-socials in .lovable/north-star/next-steps.json.",
+      "context": "Visits Dec 11 to Dec 18, 2026 (bots that declare themselves left out): 19, 18 with no referring site, 1 from the Shopify store's own address; 0 looked automated (no bursts, at most 6 visits a day). 8 of 19 visits were on phones. Pages: home 10 visits, beats page 2, product pages 5 visits across 3 products. The app is live for everyone on its custom domain; the footer links Instagram, TikTok and YouTube profiles. No marketing documents saved yet. Too few visits to read where they stop. Use the marketing skill for the outreach."
+    },
+    {
+      "id": "promote-drops-with-meta-ads",
+      "lane": "reach",
+      "title": "Promote your newest kits and beats with a Facebook and Instagram ad",
+      "status": "open",
+      "problem": "Few trap producers on Facebook and Instagram reach the store yet",
+      "cause": "The likely cause is that producers scrolling Facebook and Instagram never see the newest kits and beats.",
+      "kind": "change",
+      "source": "connector-picks",
+      "connector": "meta_ads",
+      "target": {
+        "metric": "Orders completed through Shopify checkout each week",
+        "window_days": 14
+      },
+      "cta": "Promote a new drop with ads",
+      "change": "Aim a small ad at trap producers that opens the kit's own page, so they can hear it and buy.",
+      "message": "Connect Meta ads and help me create a campaign promoting my newest sound kits and beats to trap music producers.\nOnly 19 visits reached my store from Dec 11 to Dec 18. Ask me my budget before you set anything live, and send the ad to the product's own page.\nThis is step promote-drops-with-meta-ads in .lovable/north-star/next-steps.json.",
+      "context": "19 visits Dec 11 to Dec 18, 2026 (0 looked automated), 18 with no referring site. The site's page head already loads a Meta Pixel. Meta ads is not linked yet. Use the marketing skill and the ads guidance, including its profitability checks, before any spend."
+    },
+    {
+      "id": "honest-add-to-cart-message",
+      "lane": "polish",
+      "title": "Tell visitors when a kit or beat didn't reach the cart",
+      "status": "open",
+      "problem": "Visitors can't tell when adding a kit or beat to the cart failed",
+      "cause": "When the store can't reach Shopify, the button still says the item was added, so visitors find it missing from the cart at checkout.",
+      "kind": "change",
+      "source": "code",
+      "cta": "Show when adding fails",
+      "change": "Show a try-again message on the product page and card instead of \"Added\", so visitors can retry.",
+      "message": "When adding a kit or beat to the cart fails, my store still shows \"Added\". Make the product page and the product cards show a clear try-again message instead, and only show \"Added\" when the item really reached the cart. This is step honest-add-to-cart-message in .lovable/north-star/next-steps.json.",
+      "context": "Found in the code: the cart store catches and logs errors from the Shopify cart calls (cart creation returning nothing, failed line adds) without telling the page, and both the product page and the product card show the \"Added\" toast after every attempt. No runtime errors were recorded Dec 11 to Dec 18, 2026, so this is a fault in the code, not one visitors were seen hitting."
+    },
+    {
+      "id": "redirect-old-about-contact-links",
+      "lane": "polish",
+      "title": "Send the old About and Contact addresses to the home page sections",
+      "status": "open",
+      "problem": "Visitors on old About and Contact addresses get a missing page",
+      "cause": "Those addresses open a plain \"This page doesn't exist.\" screen, so visitors don't see the store's kits or contact links.",
+      "kind": "change",
+      "source": "code",
+      "cta": "Open About and Contact again",
+      "change": "Send them to the home page's Why JVVMADEIT and contact parts, so visitors land in the store.",
+      "message": "Visitors open my store at the old About and Contact addresses and get the \"This page doesn't exist.\" screen. Send those two addresses to the matching sections of my home page (the Why JVVMADEIT section and the footer with my socials). This is step redirect-old-about-contact-links in .lovable/north-star/next-steps.json.",
+      "context": "Dec 11 to Dec 18, 2026: 1 visit opened /about and 1 opened /contact, of 19 visits (0 looked automated). The app has no routes for them; the home page has sections with ids about and contact."
+    }
+  ]
+}
