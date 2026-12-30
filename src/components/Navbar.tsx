@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import logoAsset from "@/assets/jvv-logo.jpeg.asset.json";
 import { CartButton } from "./CartButton";
 
 export const Navbar = () => (
@@ -7,7 +6,7 @@ export const Navbar = () => (
     <div className="container flex items-center justify-between py-4">
       <Link to="/" className="flex items-center gap-2 group">
         <img
-          src={logoAsset.url}
+          src="/jvv-logo.jpeg"
           alt="JVVMADEIT"
           className="w-9 h-9 rounded-full object-cover transition-transform group-hover:rotate-12"
         />

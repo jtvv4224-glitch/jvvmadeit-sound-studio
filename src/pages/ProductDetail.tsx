@@ -9,27 +9,6 @@ import { PRODUCT_BY_HANDLE_QUERY, storefrontApiRequest } from "@/lib/shopify";
 import { useCartStore } from "@/stores/cartStore";
 import { Seo } from "@/components/Seo";
 import { toast } from "sonner";
-import diamondAudio from "@/assets/diamond.mp3.asset.json";
-import quantumAudio from "@/assets/quantum.mp3.asset.json";
-import ghostAudio from "@/assets/ghost.mp3.asset.json";
-import coastAudio from "@/assets/coast.mp3.asset.json";
-import victoryAudio from "@/assets/victory.mp3.asset.json";
-import sunriseAudio from "@/assets/sunrise.mp3.asset.json";
-import constellationAudio from "@/assets/constellation.mp3.asset.json";
-import leteAudio from "@/assets/lete.mp3.asset.json";
-import tempoAudio from "@/assets/tempo.mp3.asset.json";
-import clubAudio from "@/assets/club.mp3.asset.json";
-import pixelAudio from "@/assets/pixel.mp3.asset.json";
-import alpsAudio from "@/assets/alps.mp3.asset.json";
-import palmsAudio from "@/assets/palms.mp3.asset.json";
-import truthAudio from "@/assets/truth.mp3.asset.json";
-import vanishedAudio from "@/assets/vanished.mp3.asset.json";
-import starAudio from "@/assets/star.mp3.asset.json";
-import drumsExampleAudio from "@/assets/drums-example.mp3.asset.json";
-import liarAudio from "@/assets/liar.mp3.asset.json";
-import geekedAudio from "@/assets/geeked.mp3.asset.json";
-import protectAudio from "@/assets/protect.mp3.asset.json";
-import myriadAudio from "@/assets/myriad.mp3.asset.json";
 
 const ProductDetail = () => {
   const { handle } = useParams();
@@ -132,67 +111,67 @@ const ProductDetail = () => {
                 <AudioPlayer src="/audio/ken-carson-lab.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("vanished") || product.title?.toLowerCase().includes("vanished")) && (
-                <AudioPlayer src={vanishedAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/vanished.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("quantum") || product.title?.toLowerCase().includes("quantum")) && (
-                <AudioPlayer src={quantumAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/quantum.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("diamond") || product.handle?.toLowerCase().includes("prettifun") || product.title?.toLowerCase().includes("diamond") || product.title?.toLowerCase().includes("prettifun")) && (
-                <AudioPlayer src={diamondAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/diamond.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("ghost") || product.handle?.toLowerCase().includes("lex-luger") || product.title?.toLowerCase().includes("ghost") || product.title?.toLowerCase().includes("lex luger")) && (
-                <AudioPlayer src={ghostAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/ghost.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("coast") || product.handle?.toLowerCase().includes("slayrrex") || product.title?.toLowerCase().includes("coast") || product.title?.toLowerCase().includes("slayrrex")) && (
-                <AudioPlayer src={coastAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/coast.mp3" label="PREVIEW - TAGGED" />
               )}
               {((product.handle?.toLowerCase().includes("victory") || product.handle?.toLowerCase().includes("metro-boomin") || product.handle?.toLowerCase().includes("metro boomin") || product.title?.toLowerCase().includes("victory") || product.title?.toLowerCase().includes("metro-boomin") || product.title?.toLowerCase().includes("metro boomin")) && !product.handle?.toLowerCase().includes("midi") && !product.title?.toLowerCase().includes("midi")) && (
-                <AudioPlayer src={victoryAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/victory.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("sunrise") || product.title?.toLowerCase().includes("sunrise")) && (
-                <AudioPlayer src={sunriseAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/sunrise.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("constellation") || product.title?.toLowerCase().includes("constellation")) && (
-                <AudioPlayer src={constellationAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/constellation.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("l-ete") || product.handle?.toLowerCase().includes("lete") || product.handle?.toLowerCase().includes("chasethemoney") || product.title?.toLowerCase().includes("l'été") || product.title?.toLowerCase().includes("l'ete") || product.title?.toLowerCase().includes("chasethemoney")) && (
-                <AudioPlayer src={leteAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/lete.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("tempo") || product.handle?.toLowerCase().includes("lil-tecca") || product.title?.toLowerCase().includes("tempo") || product.title?.toLowerCase().includes("lil tecca")) && (
-                <AudioPlayer src={tempoAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/tempo.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("club") || product.handle?.toLowerCase().includes("xaviersobased") || product.title?.toLowerCase().includes("club") || product.title?.toLowerCase().includes("xaviersobased")) && (
-                <AudioPlayer src={clubAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/club.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("pixel") || product.title?.toLowerCase().includes("pixel")) && (
-                <AudioPlayer src={pixelAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/pixel.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("alps") || product.title?.toLowerCase().includes("alps")) && (
-                <AudioPlayer src={alpsAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/alps.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("palms") || product.title?.toLowerCase().includes("palms")) && (
-                <AudioPlayer src={palmsAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/palms.mp3" label="PREVIEW - TAGGED" />
               )}
               {(((product.handle?.toLowerCase().includes("slayr") || product.title?.toLowerCase().includes("slayr")) && !product.handle?.toLowerCase().includes("coast") && !product.title?.toLowerCase().includes("coast")) || product.handle?.toLowerCase().includes("truth") || product.title?.toLowerCase().includes("truth")) && (
-                <AudioPlayer src={truthAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/truth.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("star") || product.title?.toLowerCase().includes("star")) && (
-                <AudioPlayer src={starAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/star.mp3" label="PREVIEW - TAGGED" />
               )}
               {((product.handle?.toLowerCase().includes("midi") && product.handle?.toLowerCase().includes("victory")) || (product.title?.toLowerCase().includes("midi") && product.title?.toLowerCase().includes("victory"))) && (
-                <AudioPlayer src={drumsExampleAudio.url} label="EXAMPLE" />
+                <AudioPlayer src="/audio/drums-example.mp3" label="EXAMPLE" />
               )}
               {(product.handle?.toLowerCase().includes("liar") || product.title?.toLowerCase().includes("liar")) && (
-                <AudioPlayer src={liarAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/liar.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("geeked") || product.title?.toLowerCase().includes("geeked")) && (
-                <AudioPlayer src={geekedAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/geeked.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("protect") || product.title?.toLowerCase().includes("protect")) && (
-                <AudioPlayer src={protectAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/protect.mp3" label="PREVIEW - TAGGED" />
               )}
               {(product.handle?.toLowerCase().includes("myriad") || product.title?.toLowerCase().includes("myriad")) && (
-                <AudioPlayer src={myriadAudio.url} label="PREVIEW - TAGGED" />
+                <AudioPlayer src="/audio/myriad.mp3" label="PREVIEW - TAGGED" />
               )}
               <Button onClick={handleAdd} disabled={isLoading || !variant} size="lg" className="rounded-none h-14 px-8 bg-foreground text-background hover:bg-bone font-bold uppercase tracking-wider">
                 {isLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <><Plus className="w-5 h-5 mr-2" />Add to Cart</>}

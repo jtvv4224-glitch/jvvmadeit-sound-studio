@@ -2,8 +2,6 @@ import { cleanup, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { MemoryRouter } from "react-router-dom";
 import ProductDetail from "./ProductDetail";
-import myriadAudio from "@/assets/myriad.mp3.asset.json";
-import protectAudio from "@/assets/protect.mp3.asset.json";
 import { storefrontApiRequest } from "@/lib/shopify";
 
 vi.mock("@/lib/shopify", () => ({ PRODUCT_BY_HANDLE_QUERY: "", storefrontApiRequest: vi.fn() }));
@@ -31,13 +29,13 @@ describe("MYRIAD preview assignment", () => {
     await showProduct("YEAT TYPE BEAT: MYRIAD (148BPM GMINOR)", "yeat-type-beat-myriad-148bpm-gminor");
     const players = screen.getAllByLabelText("PREVIEW - TAGGED");
     expect(players).toHaveLength(1);
-    expect(players[0]).toHaveAttribute("src", myriadAudio.url);
+    expect(players[0]).toHaveAttribute("src", "/audio/myriad.mp3");
   });
 
   it("keeps PROTECT on its own preview instead of MYRIAD", async () => {
     await showProduct("protect type beat: i guess (152bpm Aminor)", "protect-type-beat-i-guess-152bpm-aminor");
     const players = screen.getAllByLabelText("PREVIEW - TAGGED");
     expect(players).toHaveLength(1);
-    expect(players[0]).toHaveAttribute("src", protectAudio.url);
+    expect(players[0]).toHaveAttribute("src", "/audio/protect.mp3");
   });
 });
